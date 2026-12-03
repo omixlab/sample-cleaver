@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cleaver"
+version = "3.0.0"
+description = "Modular machine learning framework (SVR-RBF, XGBoost, LightGBM, CatBoost) for peptide half-life, ADMET, ExPASy PeptideCutter & MEROPS cleavage prediction with SHAP explainability and leak-free OECD validation."
+readme = "README.md"
+authors = [
+    { name = "OmixLab / Computational Peptide Biology Group", email = "dev@cleaver.bio" }
+]
+license = { text = "MIT" }
+keywords = [
+    "peptide",
+    "proteolysis",
+    "half-life",
+    "admet",
+    "peptidecutter",
+    "pharmacokinetics",
+    "machine-learning",
+    "MEROPS",
+    "applicability-domain",
+    "conformal-prediction"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent"
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.20.0",
+    "scipy>=1.7.0",
+    "pandas>=1.3.0",
+    "scikit-learn>=1.2.0",
+    "xgboost>=2.0.0",
+    "lightgbm>=4.0.0",
+    "catboost>=1.2.0",
+    "shap>=0.44.0",
+    "statsmodels>=0.14.0",
+    "scikit-posthocs>=0.9.0",
+    "networkx>=3.0",
+    "biopython>=1.78",
+    "matplotlib>=3.4.0",
+    "Pillow>=9.0.0",
+    "joblib>=1.1.0",
+    "flask>=2.0.0",
+    "openpyxl>=3.0.0"
+]
+
+[project.scripts]
+cleaver = "cleaver.cli:main"
+cleaver-web = "cleaver.web:main"
+
+[project.urls]
+Homepage = "https://github.com/omixlab/sample-cleaver"
+Repository = "https://github.com/omixlab/sample-cleaver.git"
+Documentation = "https://github.com/omixlab/sample-cleaver#readme"
+
+[tool.setuptools]
+packages = [
+    "cleaver",
+    "cleaver.descriptors",
+    "cleaver.preprocessing",
+    "cleaver.training",
+    "cleaver.evaluation",
+    "cleaver.deployment",
+    "cleaver.models",
+]
+package-dir = {"cleaver" = "."}
+
+[tool.setuptools.package-data]
+"cleaver" = ["data/*.csv", "data/*.tsv", "data/*.json", "data/*.joblib", "data/structures/*.pdb", "templates/*"]

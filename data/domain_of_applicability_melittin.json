@@ -1,0 +1,170 @@
+{
+  "peptide_sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+  "is_inside_domain": true,
+  "decision": "INSIDE_DOMAIN_HIGH_CONFIDENCE",
+  "confidence_level": "High (Core Training Domain)",
+  "leverage": {
+    "h_query": 0.0087,
+    "h_critical_warning": 0.0458,
+    "leverage_ratio": 0.19,
+    "is_inside": true,
+    "criterion": "h <= h* = 3*(p+1)/N"
+  },
+  "mahalanobis": {
+    "distance": 2.51,
+    "threshold_95pct": 5.15,
+    "threshold_99pct": 6.46,
+    "is_inside_95": true,
+    "is_inside_99": true,
+    "distance_ratio_to_95": 0.49
+  },
+  "latent_space": {
+    "n_components": 10,
+    "explained_variance_ratio": 0.7209,
+    "explained_variance_percentage": "72.1%"
+  },
+  "bounding_box": {
+    "n_properties_checked": 10,
+    "n_violations": 0,
+    "violations": [],
+    "is_inside": true,
+    "property_details": {
+      "length": {
+        "query_value": 26.0,
+        "training_min": 3.0,
+        "training_max": 59.0,
+        "training_p01": 4.0,
+        "training_p99": 46.8,
+        "within_full_range": true,
+        "within_core_percentile": true
+      },
+      "molecular_weight": {
+        "query_value": 2845.74,
+        "training_min": 307.09,
+        "training_max": 6830.51,
+        "training_p01": 540.35,
+        "training_p99": 5114.18,
+        "within_full_range": true,
+        "within_core_percentile": true
+      },
+      "net_charge_pH74": {
+        "query_value": 4.99,
+        "training_min": -7.96,
+        "training_max": 10.86,
+        "training_p01": -4.99,
+        "training_p99": 9.02,
+        "within_full_range": true,
+        "within_core_percentile": true
+      },
+      "isoelectric_point": {
+        "query_value": 12.51,
+        "training_min": 2.84,
+        "training_max": 13.18,
+        "training_p01": 2.89,
+        "training_p99": 12.78,
+        "within_full_range": true,
+        "within_core_percentile": true
+      },
+      "gravy": {
+        "query_value": 0.27,
+        "training_min": -3.64,
+        "training_max": 2.57,
+        "training_p01": -2.18,
+        "training_p99": 1.99,
+        "within_full_range": true,
+        "within_core_percentile": true
+      },
+      "aromaticity": {
+        "query_value": 0.04,
+        "training_min": 0.0,
+        "training_max": 0.67,
+        "training_p01": 0.0,
+        "training_p99": 0.4,
+        "within_full_range": true,
+        "within_core_percentile": true
+      },
+      "hydrophobic_moment": {
+        "query_value": 0.35,
+        "training_min": 0.0,
+        "training_max": 1.36,
+        "training_p01": 0.02,
+        "training_p99": 1.1,
+        "within_full_range": true,
+        "within_core_percentile": true
+      },
+      "instability_index": {
+        "query_value": 60.0,
+        "training_min": 33.33,
+        "training_max": 85.0,
+        "training_p01": 42.0,
+        "training_p99": 76.92,
+        "within_full_range": true,
+        "within_core_percentile": true
+      },
+      "aliphatic_index": {
+        "query_value": 135.0,
+        "training_min": 0.0,
+        "training_max": 205.0,
+        "training_p01": 0.0,
+        "training_p99": 195.0,
+        "within_full_range": true,
+        "within_core_percentile": true
+      },
+      "boman_index": {
+        "query_value": -0.13,
+        "training_min": -0.58,
+        "training_max": 0.73,
+        "training_p01": -0.49,
+        "training_p99": 0.56,
+        "within_full_range": true,
+        "within_core_percentile": true
+      }
+    }
+  },
+  "knn_neighborhood": {
+    "mean_distance_k5": 5.75,
+    "training_95pct": 6.99,
+    "training_99pct": 10.15,
+    "percentile_in_training": 90.7,
+    "nearest_peptides": [
+      {
+        "sequence": "FVPIFTYGELQRVQQRKESKKMITIR",
+        "length": 26,
+        "environment": "Mammalian Plasma",
+        "half_life_seconds": 263.4
+      },
+      {
+        "sequence": "FVPIFTYGELQRVQQRKESKKPPMITIR",
+        "length": 28,
+        "environment": "Mammalian Plasma",
+        "half_life_seconds": 315.0
+      },
+      {
+        "sequence": "QIGLFRVASMASEKMK",
+        "length": 16,
+        "environment": "Simulated Intestinal Fluid (SIF)",
+        "half_life_seconds": 0.0021
+      },
+      {
+        "sequence": "MAPRGFSCLLLLTGEIDLPVKRRA",
+        "length": 24,
+        "environment": "Mammalian Plasma",
+        "half_life_seconds": 1800.0
+      },
+      {
+        "sequence": "FVPIFTYGELQRVQQRKESKKPPAKLAALKA",
+        "length": 31,
+        "environment": "Mammalian Plasma",
+        "half_life_seconds": 596.4
+      }
+    ]
+  },
+  "oecd_compliance": {
+    "principle_1_defined_endpoint": "Yes (log10 metabolic half-life in seconds across defined physiological media)",
+    "principle_2_unambiguous_algorithm": "Yes (Leak-free Sklearn Pipeline Ensemble + MEROPS PWMs + ExPASy PeptideCutter + Analytical/3D SASA)",
+    "principle_3_defined_domain_of_applicability": "Yes (Williams Leverage, Mahalanobis PCA, Physicochemical Box, k-NN)",
+    "principle_4_appropriate_goodness_of_fit_and_robustness": "Yes (Homology-Grouped 5x5 Nested CV, Locked External Hold-Out, Y-Randomization, Out-of-Sample Conformal CI)",
+    "principle_5_mechanistic_interpretation": "Yes (ExPASy PeptideCutter + MEROPS scissile bonds, steric accessibility, terminal capping)"
+  },
+  "explicit_user_message": "INSIDE applicability domain (INSIDE_DOMAIN_HIGH_CONFIDENCE): Williams leverage h/h* = 0.19 (<=1.0), Mahalanobis D/D95 = 0.49, 0 physicochemical range violations."
+}

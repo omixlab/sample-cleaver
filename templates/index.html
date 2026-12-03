@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cleaver | Peptide Pharmacokinetics & Degradation Predictor</title>
+  <style>
+    :root {
+      --primary: #0284c7;
+      --primary-hover: #0369a1;
+      --primary-light: #e0f2fe;
+      --success: #16a34a;
+      --success-light: #dcfce7;
+      --warning: #d97706;
+      --warning-light: #fef3c7;
+      --danger: #dc2626;
+      --danger-light: #fee2e2;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 0 0 40px 0;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      padding: 32px 24px;
+      border-bottom: 3px solid var(--primary);
+    }
+    .header-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo-badge {
+      background: var(--primary);
+      color: white;
+      font-weight: 800;
+      font-size: 20px;
+      padding: 6px 14px;
+      border-radius: 8px;
+      letter-spacing: 1px;
+    }
+    h1 { font-size: 26px; font-weight: 700; }
+    .subtitle { color: #94a3b8; font-size: 15px; max-width: 850px; }
+
+    .badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .badge-primary { background: rgba(2, 132, 199, 0.25); color: #7dd3fc; border-color: #0284c7; }
+
+    .main-container {
+      max-width: 1280px;
+      margin: -20px auto 0 auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 4px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      padding: 8px 16px;
+      border: none;
+      background: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .tab-btn.active {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+
+    .textarea-input {
+      width: 100%;
+      height: 140px;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      color: var(--text);
+      resize: vertical;
+      background: #fafafa;
+    }
+    .textarea-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-light);
+    }
+
+    .dropzone {
+      border: 2px dashed var(--border);
+      border-radius: 8px;
+      padding: 32px 20px;
+      text-align: center;
+      background: #fafafa;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .dropzone:hover, .dropzone.dragover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 16px;
+      gap: 12px;
+    }
+    .sample-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .sample-label { font-size: 13px; font-weight: 600; color: var(--text-muted); }
+    .btn-secondary {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 500;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn-secondary:hover { background: #f1f5f9; }
+
+    .btn-primary {
+      background: var(--primary);
+      border: none;
+      color: white;
+      padding: 10px 24px;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.15s;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .btn-export-csv {
+      background: var(--success);
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-export-csv:hover { background: #15803d; }
+
+    .btn-export-xlsx {
+      background: #0284c7;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-export-xlsx:hover { background: #0369a1; }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+    .stat-value { font-size: 22px; font-weight: 700; color: var(--text); }
+    .stat-label { font-size: 12px; color: var(--text-muted); font-weight: 500; }
+
+    .table-container {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+    th {
+      background: #f1f5f9;
+      color: #334155;
+      font-weight: 700;
+      padding: 10px 12px;
+      border-bottom: 2px solid var(--border);
+      white-space: nowrap;
+    }
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+    tr:hover { background-color: #f8fafc; }
+
+    .seq-cell {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #0f172a;
+      max-width: 180px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .len-pill {
+      font-size: 11px;
+      font-weight: 600;
+      background: #e2e8f0;
+      color: #475569;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-left: 6px;
+    }
+
+    .ad-badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .ad-high { background: var(--success-light); color: var(--success); }
+    .ad-mod { background: var(--warning-light); color: var(--warning); }
+    .ad-out { background: var(--danger-light); color: var(--danger); }
+
+    .ci-subtext {
+      display: block;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .spinner {
+      border: 2px solid #ffffff;
+      border-top: 2px solid transparent;
+      border-radius: 50%;
+      width: 14px;
+      height: 14px;
+      animation: spin 0.8s linear infinite;
+      display: inline-block;
+    }
+    @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(15, 23, 42, 0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+    .modal {
+      background: white;
+      border-radius: 12px;
+      max-width: 800px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+    .close-btn {
+      background: none;
+      border: none;
+      font-size: 22px;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="brand">
+        <span class="logo-badge">CLEAVER</span>
+        <h1>Peptide Half-Life & Degradation Prediction Engine</h1>
+      </div>
+      <p class="subtitle">
+        Multi-task machine learning framework for predicting peptide metabolic clearance across physiological compartments (Human Plasma, Serum, Whole Blood, Saliva, SGF, SIF) trained on the PEPlife benchmark with OECD Principle 3 Domain of Applicability verification.
+      </p>
+      <div class="badges-row">
+        <span class="badge badge-primary">Leave-One-Out Q² = 0.960</span>
+        <span class="badge">Nested CV R² = 0.954 (5×5)</span>
+        <span class="badge">Y-Randomization cR²p = 1.013 (Pass &gt; 0.50)</span>
+        <span class="badge">95% Conformal Prediction Intervals (95.0% coverage)</span>
+        <span class="badge">OECD Principle 3 AD Compliant</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="main-container">
+
+    <!-- Input Card -->
+    <div class="card">
+      <div class="card-title">
+        <span>Input Peptide Sequences</span>
+        <span style="font-size: 13px; font-weight: normal; color: var(--text-muted);">Standard 20 amino acids supported</span>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" id="tabTextBtn" onclick="switchTab('text')">Text Input (Single / Multi / FASTA)</button>
+        <button class="tab-btn" id="tabFileBtn" onclick="switchTab('file')">File Upload (.fasta / .txt / .csv)</button>
+      </div>
+
+      <!-- Tab 1: Text Area -->
+      <div id="textTabContent">
+        <textarea id="sequenceInput" class="textarea-input" placeholder="Enter peptide sequence(s):&#10;• Single sequence: GIGAVLKVLTTGLPALISWIKRKRQQ (Melittin)&#10;• Multiple sequences: one per line&#10;• FASTA format:&#10;&gt;Melittin&#10;GIGAVLKVLTTGLPALISWIKRKRQQ&#10;&gt;CecropinA&#10;KWKLFKKIEKVGQNIRDGIIKAGPAVAVVGQATQIAK"></textarea>
+      </div>
+
+      <!-- Tab 2: File Upload -->
+      <div id="fileTabContent" style="display: none;">
+        <div class="dropzone" id="dropZone" onclick="document.getElementById('fileInput').click()">
+          <div style="font-size: 32px; margin-bottom: 8px;">📂</div>
+          <div style="font-weight: 600; margin-bottom: 4px;">Click to browse or drag and drop sequence file</div>
+          <div style="font-size: 12px; color: var(--text-muted);">Supports .fasta, .fa, .txt, .csv, .tsv</div>
+          <input type="file" id="fileInput" style="display: none;" accept=".fasta,.fa,.txt,.csv,.tsv" onchange="handleFileSelect(this)">
+          <div id="selectedFileName" style="margin-top: 10px; font-weight: 600; color: var(--primary);"></div>
+        </div>
+      </div>
+
+      <!-- Actions & Samples -->
+      <div class="action-row">
+        <div class="sample-buttons">
+          <span class="sample-label">Load Examples:</span>
+          <button class="btn-secondary" onclick="loadSample('single')">Melittin (Honeybee AMP)</button>
+          <button class="btn-secondary" onclick="loadSample('multiple')">5 Insect AMPs</button>
+          <button class="btn-secondary" onclick="loadSample('fasta')">FASTA Insect AMPs</button>
+          <button class="btn-secondary" onclick="clearInput()">Clear</button>
+        </div>
+
+        <button class="btn-primary" id="predictBtn" onclick="runPrediction()">
+          <span id="btnSpinner" class="spinner" style="display: none;"></span>
+          <span id="btnText">Predict Pharmacokinetics</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Results Card (Hidden until run) -->
+    <div class="card" id="resultsCard" style="display: none;">
+      <div class="card-title">
+        <span>Predicted Physiological Half-Lives (<i>t</i><sub>&frac12;</sub>)</span>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn-export-csv" onclick="exportData('csv')">📥 Export CSV</button>
+          <button class="btn-export-xlsx" onclick="exportData('xlsx')">📊 Export Excel (.xlsx)</button>
+        </div>
+      </div>
+
+      <!-- Summary Stats -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value" id="statTotalPeptides">0</div>
+          <div class="stat-label">Total Peptides Evaluated</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="statInDomain">0%</div>
+          <div class="stat-label">Inside Applicability Domain (OECD)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="statMedianPlasma">-</div>
+          <div class="stat-label">Median Human Plasma Half-Life (<i>t</i><sub>&frac12;</sub>)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="statSIFStatus">Aggressive</div>
+          <div class="stat-label">Intestinal Clearance (Trypsin Vulnerability)</div>
+        </div>
+      </div>
+
+      <!-- Filter bar -->
+      <div style="margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center;">
+        <input type="text" id="filterInput" placeholder="Filter sequences by ID or motif..." onkeyup="filterTable()" style="padding: 6px 12px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; width: 280px;">
+        <span style="font-size: 12px; color: var(--text-muted);" id="tableCountDisplay"></span>
+      </div>
+
+      <!-- Results Table -->
+      <div class="table-container">
+        <table id="resultsTable">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Peptide ID</th>
+              <th>Sequence</th>
+              <th>Human Plasma <i>t</i><sub>&frac12;</sub></th>
+              <th>Human Serum</th>
+              <th>Whole Blood</th>
+              <th>Intestine (SIF)</th>
+              <th>PeptideCutter</th>
+              <th>ADMET Risk</th>
+              <th>OECD Domain</th>
+              <th>Primary Driver</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modalTitle" style="font-size: 18px; font-weight: 700;">Peptide Pharmacokinetic Profile</h3>
+        <button class="close-btn" onclick="closeModal()">&times;</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    let currentResults = [];
+    let uploadedFile = null;
+
+    function switchTab(tab) {
+      document.getElementById('tabTextBtn').classList.toggle('active', tab === 'text');
+      document.getElementById('tabFileBtn').classList.toggle('active', tab === 'file');
+      document.getElementById('textTabContent').style.display = tab === 'text' ? 'block' : 'none';
+      document.getElementById('fileTabContent').style.display = tab === 'file' ? 'block' : 'none';
+    }
+
+    function handleFileSelect(input) {
+      if (input.files && input.files[0]) {
+        uploadedFile = input.files[0];
+        document.getElementById('selectedFileName').innerText = "Selected file: " + uploadedFile.name + " (" + (uploadedFile.size / 1024).toFixed(1) + " KB)";
+      }
+    }
+
+    // Drag and drop handlers
+    const dropZone = document.getElementById('dropZone');
+    ['dragenter', 'dragover'].forEach(eventName => {
+      dropZone.addEventListener(eventName, (e) => { e.preventDefault(); dropZone.classList.add('dragover'); }, false);
+    });
+    ['dragleave', 'drop'].forEach(eventName => {
+      dropZone.addEventListener(eventName, (e) => { e.preventDefault(); dropZone.classList.remove('dragover'); }, false);
+    });
+    dropZone.addEventListener('drop', (e) => {
+      const dt = e.dataTransfer;
+      const files = dt.files;
+      if (files.length > 0) {
+        uploadedFile = files[0];
+        document.getElementById('selectedFileName').innerText = "Selected file: " + uploadedFile.name + " (" + (uploadedFile.size / 1024).toFixed(1) + " KB)";
+      }
+    });
+
+    function loadSample(sampleType) {
+      switchTab('text');
+      fetch('/api/sample/' + sampleType)
+        .then(r => r.json())
+        .then(data => {
+          document.getElementById('sequenceInput').value = data.text;
+        });
+    }
+
+    function clearInput() {
+      document.getElementById('sequenceInput').value = '';
+      uploadedFile = null;
+      document.getElementById('selectedFileName').innerText = '';
+    }
+
+    function runPrediction() {
+      const textVal = document.getElementById('sequenceInput').value.trim();
+      const isFileTab = document.getElementById('fileTabContent').style.display !== 'none';
+
+      if (isFileTab && !uploadedFile && !textVal) {
+        alert("Please select a file to upload or enter peptide sequences.");
+        return;
+      }
+      if (!isFileTab && !textVal) {
+        alert("Please enter at least one peptide sequence.");
+        return;
+      }
+
+      const btn = document.getElementById('predictBtn');
+      const spinner = document.getElementById('btnSpinner');
+      const btnText = document.getElementById('btnText');
+      btn.disabled = true;
+      spinner.style.display = 'inline-block';
+      btnText.innerText = 'Calculating Pharmacokinetics...';
+
+      let fetchPromise;
+      if (isFileTab && uploadedFile) {
+        const formData = new FormData();
+        formData.append('file', uploadedFile);
+        fetchPromise = fetch('/api/predict', { method: 'POST', body: formData });
+      } else {
+        fetchPromise = fetch('/api/predict', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text: textVal })
+        });
+      }
+
+      fetchPromise
+        .then(response => {
+          if (!response.ok) {
+            return response.json().then(err => { throw new Error(err.message || 'Prediction failed'); });
+          }
+          return response.json();
+        })
+        .then(data => {
+          currentResults = data.peptides || [];
+          renderResults(currentResults);
+        })
+        .catch(err => {
+          alert("Error: " + err.message);
+        })
+        .finally(() => {
+          btn.disabled = false;
+          spinner.style.display = 'none';
+          btnText.innerText = 'Predict Pharmacokinetics';
+        });
+    }
+
+    function renderResults(peptides) {
+      document.getElementById('resultsCard').style.display = 'block';
+      const tbody = document.getElementById('tableBody');
+      tbody.innerHTML = '';
+
+      let inDomainCount = 0;
+      let plasmaHalfLives = [];
+
+      peptides.forEach((p, idx) => {
+        if (p.is_inside_domain) inDomainCount++;
+        if (p.plasma_sec > 0) plasmaHalfLives.push(p.plasma_sec);
+
+        let adClass = 'ad-high';
+        let adText = 'Inside (High)';
+        if (p.ad_status === 'INSIDE_DOMAIN_MODERATE_CONFIDENCE') {
+          adClass = 'ad-mod';
+          adText = 'Inside (Mod)';
+        } else if (!p.is_inside_domain) {
+          adClass = 'ad-out';
+          adText = 'Out of Domain';
+        }
+
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${idx + 1}</td>
+          <td style="font-weight: 600;">${p.id}</td>
+          <td>
+            <div class="seq-cell" title="${p.sequence}">${p.sequence}</div>
+            <span class="len-pill">${p.length} AA</span>
+          </td>
+          <td>
+            <strong style="color: var(--primary);">${p.plasma}</strong>
+            <span class="ci-subtext">95% CI: ${p.plasma_ci}</span>
+          </td>
+          <td>${p.serum}</td>
+          <td>${p.blood}</td>
+          <td style="color: #b91c1c; font-weight: 600;">${p.sif}</td>
+          <td><strong>${p.pc_n_cutting}</strong> enz.<span class="ci-subtext">${p.pc_phys_sites} phys. cuts</span></td>
+          <td><span style="font-size: 11px; font-weight: 600;">Hemo: ${p.hemo_risk_idx}</span><span class="ci-subtext">Instab: ${p.instability}</span></td>
+          <td><span class="ad-badge ${adClass}">${adText}</span></td>
+          <td style="font-size: 12px; max-width: 160px;">${p.primary_driver}</td>
+          <td>
+            <button class="btn-secondary" onclick="showDetail(${idx})" style="padding: 4px 8px; font-size: 11px;">Details</button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      // Update Summary Cards
+      document.getElementById('statTotalPeptides').innerText = peptides.length;
+      document.getElementById('statInDomain').innerText = ((inDomainCount / peptides.length) * 100).toFixed(0) + '%';
+      if (plasmaHalfLives.length > 0) {
+        plasmaHalfLives.sort((a, b) => a - b);
+        const medSec = plasmaHalfLives[Math.floor(plasmaHalfLives.length / 2)];
+        document.getElementById('statMedianPlasma').innerText = medSec < 3600 ? (medSec / 60).toFixed(1) + ' min' : (medSec / 3600).toFixed(2) + ' h';
+      }
+
+      document.getElementById('tableCountDisplay').innerText = `Showing ${peptides.length} of ${peptides.length} peptides`;
+      document.getElementById('resultsCard').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function filterTable() {
+      const q = document.getElementById('filterInput').value.toUpperCase();
+      const rows = document.getElementById('tableBody').getElementsByTagName('tr');
+      let visible = 0;
+      for (let i = 0; i < rows.length; i++) {
+        const text = rows[i].innerText.toUpperCase();
+        if (text.indexOf(q) > -1) {
+          rows[i].style.display = '';
+          visible++;
+        } else {
+          rows[i].style.display = 'none';
+        }
+      }
+      document.getElementById('tableCountDisplay').innerText = `Showing ${visible} of ${rows.length} peptides`;
+    }
+
+    function exportData(format) {
+      if (!currentResults || currentResults.length === 0) {
+        alert("No results to export.");
+        return;
+      }
+
+      fetch('/api/export/' + format, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ peptides: currentResults })
+      })
+      .then(response => {
+        if (!response.ok) throw new Error("Export failed");
+        return response.blob();
+      })
+      .then(blob => {
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `cleaver_predictions.${format}`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      })
+      .catch(err => alert("Export error: " + err.message));
+    }
+
+    function showDetail(idx) {
+      const p = currentResults[idx];
+      if (!p) return;
+
+      document.getElementById('modalTitle').innerText = `${p.id} — Detailed Pharmacokinetic & Proteolytic Profile`;
+
+      let cleavageHtml = '';
+      if (p.cleavage_sites && p.cleavage_sites.length > 0) {
+        cleavageHtml = `
+          <h4 style="margin: 16px 0 8px 0; font-size: 14px; font-weight: 700;">Predicted Proteolytic Cleavage Sites (MEROPS Specificity):</h4>
+          <table style="width: 100%; font-size: 12px; margin-bottom: 12px;">
+            <thead>
+              <tr style="background: #f8fafc;">
+                <th>Protease</th>
+                <th>Scissile Bond</th>
+                <th>Position</th>
+                <th>Probability</th>
+                <th>Physiological Compartment</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${p.cleavage_sites.slice(0, 10).map(c => `
+                <tr>
+                  <td><strong>${c.enzyme}</strong></td>
+                  <td><span style="font-family: var(--font-mono); color: #dc2626; font-weight: 700;">${c.scissile_bond}</span></td>
+                  <td>Bond ${c.position}</td>
+                  <td>${(c.probability * 100).toFixed(1)}% <span class="badge ${c.probability >= 0.7 ? 'ad-high' : 'ad-mod'}" style="font-size: 10px; padding: 1px 6px;">${c.confidence}</span></td>
+                  <td style="color: var(--text-muted);">${c.compartment}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      let derivedHtml = '';
+      if (p.derived_peptides && p.derived_peptides.length > 0) {
+        derivedHtml = `
+          <h4 style="margin: 16px 0 8px 0; font-size: 14px; font-weight: 700;">Predicted Derived Peptides (Breakdown Products &amp; Stability):</h4>
+          <table style="width: 100%; font-size: 12px; margin-bottom: 12px;">
+            <thead>
+              <tr style="background: #f8fafc;">
+                <th>Derived Peptide Sequence</th>
+                <th>Generating Protease</th>
+                <th>Residues</th>
+                <th>Length</th>
+                <th>Predicted Half-Life (<i>t</i><sub>&frac12;</sub>)</th>
+                <th>Stability Class</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${p.derived_peptides.slice(0, 12).map(f => `
+                <tr>
+                  <td><strong style="font-family: var(--font-mono); color: var(--primary);">${f.fragment_sequence}</strong></td>
+                  <td>${f.generating_enzyme}</td>
+                  <td>${f.range}</td>
+                  <td><span class="len-pill">${f.length} AA</span></td>
+                  <td><strong>${f.predicted_half_life || 'N/A'}</strong></td>
+                  <td><span style="font-size: 11px;">${f.stability_class || ''}</span></td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      let pcHtml = '';
+      const pc = p.peptidecutter || {};
+      if (pc.cutting_enzymes && pc.cutting_enzymes.length > 0) {
+        pcHtml = `
+          <h4 style="margin: 16px 0 8px 0; font-size: 14px; font-weight: 700;">ExPASy PeptideCutter Digestion (${pc.n_cutting_enzymes}/${pc.n_enzymes_evaluated} cutting agents, ${pc.total_physiological_sites} physiological sites):</h4>
+          <table style="width: 100%; font-size: 12px; margin-bottom: 12px;">
+            <thead>
+              <tr style="background: #f8fafc;">
+                <th>Enzyme / Reagent</th>
+                <th>Category</th>
+                <th>Cuts</th>
+                <th>Cleavage Positions (P1)</th>
+                <th>Compartment</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${pc.cutting_enzymes.slice(0, 12).map(e => `
+                <tr>
+                  <td><strong>${e.enzyme}</strong></td>
+                  <td>${e.category}</td>
+                  <td>${e.n_cleavages}</td>
+                  <td style="font-family: var(--font-mono); font-size: 11px;">${e.cleavage_positions.join(', ')}</td>
+                  <td style="color: var(--text-muted);">${e.compartment}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      let modsHtml = '';
+      if (p.rational_modifications && p.rational_modifications.length > 0) {
+        modsHtml = `
+          <h4 style="margin: 16px 0 8px 0; font-size: 14px; font-weight: 700;">Learned Rational Chemical Modifications (Human Plasma):</h4>
+          <table style="width: 100%; font-size: 12px; margin-bottom: 12px;">
+            <thead>
+              <tr style="background: #f8fafc;">
+                <th>Modification Strategy</th>
+                <th>Predicted Plasma <i>t</i><sub>&frac12;</sub></th>
+                <th>Fold Change</th>
+                <th>Mechanism</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${p.rational_modifications.map(m => `
+                <tr>
+                  <td><strong>${m.modification}</strong></td>
+                  <td>${m.predicted_half_life}</td>
+                  <td><span style="color: #16a34a; font-weight: 700;">${m.fold_increase}</span></td>
+                  <td>${m.mechanism}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      let driversHtml = '';
+      if (p.degradation_drivers && p.degradation_drivers.length > 0) {
+        driversHtml = `
+          <h4 style="margin: 16px 0 8px 0; font-size: 14px; font-weight: 700;">Identified Biological Degradation Drivers:</h4>
+          <ul style="padding-left: 20px; font-size: 12.5px; line-height: 1.6;">
+            ${p.degradation_drivers.map(d => `
+              <li><strong>[${d.impact}] ${d.factor}</strong> (${d.compartments}): ${d.detail}</li>
+            `).join('')}
+          </ul>
+        `;
+      }
+
+      let diagramHtml = '';
+      if (p.explanation_diagram_base64) {
+        diagramHtml = `
+          <div style="margin: 12px 0 16px 0; text-align: center; border: 1px solid var(--border); border-radius: 8px; padding: 10px; background: #fff;">
+            <img src="data:image/png;base64,${p.explanation_diagram_base64}" alt="Cleavage & SHAP Diagram" style="max-width: 100%; height: auto; border-radius: 4px;" />
+          </div>
+        `;
+      }
+
+      const adBannerBg = p.is_inside_domain ? '#dcfce7' : '#fee2e2';
+      const adBannerBorder = p.is_inside_domain ? '#16a34a' : '#dc2626';
+      const adMsgHtml = p.ad_user_message ? `
+        <div style="background: ${adBannerBg}; border: 1px solid ${adBannerBorder}; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; font-size: 12.5px; color: #0f172a;">
+          <strong>OECD Domain Verdict:</strong> ${p.ad_user_message}
+        </div>
+      ` : '';
+
+      document.getElementById('modalBody').innerHTML = `
+        <div style="background: #f8fafc; padding: 12px 16px; border-radius: 8px; margin-bottom: 12px;">
+          <div style="font-family: var(--font-mono); font-size: 13px; font-weight: 700; word-break: break-all;">${p.sequence}</div>
+          <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">
+            Length: ${p.length} AA | Molecular Weight: ${p.mw} Da | Net Charge (pH 7.4): ${p.charge >= 0 ? '+' : ''}${p.charge}
+          </div>
+        </div>
+        ${adMsgHtml}
+        ${diagramHtml}
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px;">
+          <div style="border: 1px solid var(--border); border-radius: 8px; padding: 12px;">
+            <div style="font-weight: 700; font-size: 13px; margin-bottom: 6px;">OECD Principle 3 Domain Evaluation</div>
+            <div style="font-size: 12px; line-height: 1.6;">
+              • Status: <strong>${p.ad_status}</strong><br>
+              • Confidence: ${p.ad_confidence}<br>
+              • Williams Leverage Ratio: <strong>${p.leverage_ratio}</strong> (${p.leverage_ratio <= 1.0 ? 'Inside' : 'High Leverage'})<br>
+              • Mahalanobis Distance Ratio: <strong>${p.mahalanobis_ratio}</strong> (${p.mahalanobis_ratio <= 1.0 ? 'Inside 95%' : 'Borderline'})<br>
+              • Bounding Box Violations: <strong>${p.bbox_violations}</strong>
+            </div>
+          </div>
+          <div style="border: 1px solid var(--border); border-radius: 8px; padding: 12px;">
+            <div style="font-weight: 700; font-size: 13px; margin-bottom: 6px;">PEPlife-Trained Media Half-Lives &amp; ADMET</div>
+            <div style="font-size: 12px; line-height: 1.6;">
+              • Human Plasma: <strong>${p.plasma}</strong> (95% CI: ${p.plasma_ci})<br>
+              • Human Serum: <strong>${p.serum}</strong> | Whole Blood: <strong>${p.blood}</strong><br>
+              • Intestinal Fluid (SIF): <strong style="color:#b91c1c;">${p.sif}</strong><br>
+              • TPSA: <strong>${p.tpsa} Å²</strong> | Boman: <strong>${p.boman}</strong> | Instability: <strong>${p.instability}</strong><br>
+              • Hemolytic Risk: <strong>${p.hemo_risk_idx}</strong> (${p.hemo_risk_class})
+            </div>
+          </div>
+        </div>
+
+        ${driversHtml}
+        ${pcHtml}
+        ${cleavageHtml}
+        ${derivedHtml}
+        ${modsHtml}
+      `;
+
+      document.getElementById('detailModal').style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').style.display = 'none';
+    }
+
+    // Close modal on escape
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,4687 @@
+{
+  "schema_version": "3.0.0",
+  "selected_core_strategy": "SVR_RBF",
+  "sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+  "clean_sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+  "length": 26,
+  "parsed_modifications": {
+    "mod_nterm_acetylated": 0.0,
+    "mod_cterm_amidated": 0.0,
+    "mod_cyclic": 0.0,
+    "mod_d_amino": 0.0,
+    "mod_pegylated": 0.0
+  },
+  "primary_environment": "Human Plasma",
+  "display_value": "3.6 min",
+  "display_95_ci": "0.1 \u2013 159.4 min",
+  "t_half_seconds": 215.14,
+  "t_half_minutes": 3.59,
+  "t_half_hours": 0.0598,
+  "stability_class": "Rapid Cleavage (1 \u2013 30 min)",
+  "environments": {
+    "Human Plasma": {
+      "pred_log10_s": 2.333,
+      "lower_log10_s": 0.685,
+      "upper_log10_s": 3.981,
+      "t_half_seconds": 215.14,
+      "t_half_minutes": 3.59,
+      "t_half_hours": 0.0598,
+      "display_value": "3.6 min",
+      "display_95_ci": "0.1 \u2013 159.4 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Mammalian Plasma": {
+      "pred_log10_s": 2.314,
+      "lower_log10_s": 0.666,
+      "upper_log10_s": 3.962,
+      "t_half_seconds": 206.23,
+      "t_half_minutes": 3.44,
+      "t_half_hours": 0.0573,
+      "display_value": "3.4 min",
+      "display_95_ci": "0.1 \u2013 152.8 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Human Serum": {
+      "pred_log10_s": 2.77,
+      "lower_log10_s": 1.122,
+      "upper_log10_s": 4.418,
+      "t_half_seconds": 589.32,
+      "t_half_minutes": 9.82,
+      "t_half_hours": 0.1637,
+      "display_value": "9.8 min",
+      "display_95_ci": "0.2 \u2013 436.6 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Mammalian Serum": {
+      "pred_log10_s": 2.914,
+      "lower_log10_s": 1.266,
+      "upper_log10_s": 4.562,
+      "t_half_seconds": 820.15,
+      "t_half_minutes": 13.67,
+      "t_half_hours": 0.2278,
+      "display_value": "13.7 min",
+      "display_95_ci": "0.3 \u2013 607.6 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Whole Blood": {
+      "pred_log10_s": 2.18,
+      "lower_log10_s": 0.532,
+      "upper_log10_s": 3.828,
+      "t_half_seconds": 151.29,
+      "t_half_minutes": 2.52,
+      "t_half_hours": 0.042,
+      "display_value": "151.3 s",
+      "display_95_ci": "3.4 \u2013 6725.3 s",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Simulated Intestinal Fluid (SIF)": {
+      "pred_log10_s": 0.589,
+      "lower_log10_s": -1.059,
+      "upper_log10_s": 2.237,
+      "t_half_seconds": 3.88,
+      "t_half_minutes": 0.0647,
+      "t_half_hours": 0.0011,
+      "display_value": "3.9 s",
+      "display_95_ci": "0.1 \u2013 172.4 s",
+      "stability_class": "Ultra-Rapid Cleavage (< 1 min)"
+    },
+    "Other / Organ Fluids": {
+      "pred_log10_s": 2.713,
+      "lower_log10_s": 1.065,
+      "upper_log10_s": 4.361,
+      "t_half_seconds": 516.83,
+      "t_half_minutes": 8.61,
+      "t_half_hours": 0.1436,
+      "display_value": "8.6 min",
+      "display_95_ci": "0.2 \u2013 382.9 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    }
+  },
+  "predictions": {
+    "Human Plasma": {
+      "pred_log10_s": 2.333,
+      "lower_log10_s": 0.685,
+      "upper_log10_s": 3.981,
+      "t_half_seconds": 215.14,
+      "t_half_minutes": 3.59,
+      "t_half_hours": 0.0598,
+      "display_value": "3.6 min",
+      "display_95_ci": "0.1 \u2013 159.4 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Mammalian Plasma": {
+      "pred_log10_s": 2.314,
+      "lower_log10_s": 0.666,
+      "upper_log10_s": 3.962,
+      "t_half_seconds": 206.23,
+      "t_half_minutes": 3.44,
+      "t_half_hours": 0.0573,
+      "display_value": "3.4 min",
+      "display_95_ci": "0.1 \u2013 152.8 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Human Serum": {
+      "pred_log10_s": 2.77,
+      "lower_log10_s": 1.122,
+      "upper_log10_s": 4.418,
+      "t_half_seconds": 589.32,
+      "t_half_minutes": 9.82,
+      "t_half_hours": 0.1637,
+      "display_value": "9.8 min",
+      "display_95_ci": "0.2 \u2013 436.6 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Mammalian Serum": {
+      "pred_log10_s": 2.914,
+      "lower_log10_s": 1.266,
+      "upper_log10_s": 4.562,
+      "t_half_seconds": 820.15,
+      "t_half_minutes": 13.67,
+      "t_half_hours": 0.2278,
+      "display_value": "13.7 min",
+      "display_95_ci": "0.3 \u2013 607.6 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Whole Blood": {
+      "pred_log10_s": 2.18,
+      "lower_log10_s": 0.532,
+      "upper_log10_s": 3.828,
+      "t_half_seconds": 151.29,
+      "t_half_minutes": 2.52,
+      "t_half_hours": 0.042,
+      "display_value": "151.3 s",
+      "display_95_ci": "3.4 \u2013 6725.3 s",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    "Simulated Intestinal Fluid (SIF)": {
+      "pred_log10_s": 0.589,
+      "lower_log10_s": -1.059,
+      "upper_log10_s": 2.237,
+      "t_half_seconds": 3.88,
+      "t_half_minutes": 0.0647,
+      "t_half_hours": 0.0011,
+      "display_value": "3.9 s",
+      "display_95_ci": "0.1 \u2013 172.4 s",
+      "stability_class": "Ultra-Rapid Cleavage (< 1 min)"
+    },
+    "Other / Organ Fluids": {
+      "pred_log10_s": 2.713,
+      "lower_log10_s": 1.065,
+      "upper_log10_s": 4.361,
+      "t_half_seconds": 516.83,
+      "t_half_minutes": 8.61,
+      "t_half_hours": 0.1436,
+      "display_value": "8.6 min",
+      "display_95_ci": "0.2 \u2013 382.9 min",
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    }
+  },
+  "features": {
+    "molecular_weight": 2845.74,
+    "net_charge_pH74": 4.99,
+    "isoelectric_point": 12.51,
+    "gravy": 0.2731,
+    "hydrophobic_moment": 0.3526,
+    "boman_index": -0.13,
+    "bp_instability_index": 44.73
+  },
+  "admet": {
+    "sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+    "length": 26,
+    "absorption": {
+      "molecular_weight_da": 2845.74,
+      "tpsa_angstrom2": 1146.5,
+      "hbd_count": 49,
+      "hba_count": 42,
+      "rotatable_bonds": 97,
+      "lipinski_violations": 3,
+      "bro5_oral_feasible": false,
+      "oral_bioavailability_assessment": "Low passive oral bioavailability (parenteral / targeted delivery recommended)",
+      "membrane_permeability_profile": "Moderate (amphipathic / weakly cationic)"
+    },
+    "distribution": {
+      "net_charge_pH74": 4.99,
+      "net_charge_pH65_tumor": 5.0,
+      "net_charge_pH20_gastric": 5.69,
+      "isoelectric_point": 12.51,
+      "gravy": 0.2731,
+      "hydrophobic_moment_uH": 0.3526,
+      "boman_index_kcal_mol": -0.13,
+      "protein_binding_profile": "Low nonspecific protein-binding / higher membrane preference (Boman < 1.0 kcal/mol)"
+    },
+    "metabolism": {
+      "predicted_human_plasma_t12": "3.6 min",
+      "predicted_sif_t12": "3.9 s",
+      "peptidecutter_physiological_sites": 55,
+      "biopython_instability_index": 44.73,
+      "biopython_stability_class": "Unstable (>= 40)"
+    },
+    "excretion": {
+      "mw_kda": 2.846,
+      "renal_clearance_assessment": "Rapid renal glomerular filtration risk (MW < 5 kDa; PEGylation/lipidation/albumin-binding extends circulation)"
+    },
+    "toxicity_and_safety": {
+      "hemolytic_risk_index": 1.314,
+      "hemolytic_risk_class": "Low (favorable hydrophilic/amphipathic balance)",
+      "aliphatic_index": 135.0,
+      "max_hydrophobic_run": 3,
+      "aggregation_risk": "Moderate",
+      "cysteine_disulfide_liability": 0,
+      "methionine_oxidation_liability": 0,
+      "asparagine_deamidation_motifs": 0
+    },
+    "biopython_protparam": {
+      "bp_molecular_weight": 2847.45,
+      "bp_isoelectric_point": 12.0,
+      "bp_gravy": 0.2731,
+      "bp_aromaticity": 0.0385,
+      "bp_instability_index": 44.73,
+      "bp_helix_fraction": 0.3462,
+      "bp_turn_fraction": 0.1923,
+      "bp_sheet_fraction": 0.4615
+    }
+  },
+  "peptidecutter": {
+    "sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+    "length": 26,
+    "n_enzymes_evaluated": 38,
+    "n_cutting_enzymes": 14,
+    "n_non_cutting_enzymes": 24,
+    "total_physiological_sites": 55,
+    "cutting_enzymes": [
+      {
+        "enzyme": "Proteinase_K",
+        "category": "physiological",
+        "compartment": "Broad-Spectrum Serine Protease",
+        "specificity": "C-terminal to aliphatic/aromatic A/E/F/I/L/T/V/W/Y",
+        "n_cleavages": 14,
+        "cleavage_positions": [
+          2,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15,
+          16,
+          17,
+          19,
+          20
+        ],
+        "scissile_bonds": [
+          "I2 \u2702 G3",
+          "A4 \u2702 V5",
+          "V5 \u2702 L6",
+          "L6 \u2702 K7",
+          "V8 \u2702 L9",
+          "L9 \u2702 T10",
+          "T10 \u2702 T11",
+          "T11 \u2702 G12",
+          "L13 \u2702 P14",
+          "A15 \u2702 L16",
+          "L16 \u2702 I17",
+          "I17 \u2702 S18",
+          "W19 \u2702 I20",
+          "I20 \u2702 K21"
+        ],
+        "fragments": [
+          {
+            "sequence": "GI",
+            "start": 1,
+            "end": 2,
+            "range": "1\u20132",
+            "length": 2,
+            "mw_monoisotopic_da": 188.116,
+            "mw_average_da": 188.227,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "GA",
+            "start": 3,
+            "end": 4,
+            "range": "3\u20134",
+            "length": 2,
+            "mw_monoisotopic_da": 146.069,
+            "mw_average_da": 146.146,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "V",
+            "start": 5,
+            "end": 5,
+            "range": "5\u20135",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "L",
+            "start": 6,
+            "end": 6,
+            "range": "6\u20136",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "KV",
+            "start": 7,
+            "end": 8,
+            "range": "7\u20138",
+            "length": 2,
+            "mw_monoisotopic_da": 245.174,
+            "mw_average_da": 245.322,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "L",
+            "start": 9,
+            "end": 9,
+            "range": "9\u20139",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "T",
+            "start": 10,
+            "end": 10,
+            "range": "10\u201310",
+            "length": 1,
+            "mw_monoisotopic_da": 119.058,
+            "mw_average_da": 119.12,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "T",
+            "start": 11,
+            "end": 11,
+            "range": "11\u201311",
+            "length": 1,
+            "mw_monoisotopic_da": 119.058,
+            "mw_average_da": 119.12,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "GL",
+            "start": 12,
+            "end": 13,
+            "range": "12\u201313",
+            "length": 2,
+            "mw_monoisotopic_da": 188.116,
+            "mw_average_da": 188.227,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "PA",
+            "start": 14,
+            "end": 15,
+            "range": "14\u201315",
+            "length": 2,
+            "mw_monoisotopic_da": 186.1,
+            "mw_average_da": 186.211,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "L",
+            "start": 16,
+            "end": 16,
+            "range": "16\u201316",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "I",
+            "start": 17,
+            "end": 17,
+            "range": "17\u201317",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "SW",
+            "start": 18,
+            "end": 19,
+            "range": "18\u201319",
+            "length": 2,
+            "mw_monoisotopic_da": 291.122,
+            "mw_average_da": 291.307,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "I",
+            "start": 20,
+            "end": 20,
+            "range": "20\u201320",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "KRKRQQ",
+            "start": 21,
+            "end": 26,
+            "range": "21\u201326",
+            "length": 6,
+            "mw_monoisotopic_da": 842.52,
+            "mw_average_da": 843.0,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          }
+        ]
+      },
+      {
+        "enzyme": "Thermolysin",
+        "category": "physiological",
+        "compartment": "Broad-Spectrum Metalloprotease",
+        "specificity": "N-terminal to A/F/I/L/M/V (not after D/E)",
+        "n_cleavages": 11,
+        "cleavage_positions": [
+          1,
+          3,
+          4,
+          5,
+          7,
+          8,
+          12,
+          14,
+          15,
+          16,
+          19
+        ],
+        "scissile_bonds": [
+          "G1 \u2702 I2",
+          "G3 \u2702 A4",
+          "A4 \u2702 V5",
+          "V5 \u2702 L6",
+          "K7 \u2702 V8",
+          "V8 \u2702 L9",
+          "G12 \u2702 L13",
+          "P14 \u2702 A15",
+          "A15 \u2702 L16",
+          "L16 \u2702 I17",
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "G",
+            "start": 1,
+            "end": 1,
+            "range": "1\u20131",
+            "length": 1,
+            "mw_monoisotopic_da": 75.032,
+            "mw_average_da": 75.067,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "IG",
+            "start": 2,
+            "end": 3,
+            "range": "2\u20133",
+            "length": 2,
+            "mw_monoisotopic_da": 188.116,
+            "mw_average_da": 188.227,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "A",
+            "start": 4,
+            "end": 4,
+            "range": "4\u20134",
+            "length": 1,
+            "mw_monoisotopic_da": 89.048,
+            "mw_average_da": 89.094,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "V",
+            "start": 5,
+            "end": 5,
+            "range": "5\u20135",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "LK",
+            "start": 6,
+            "end": 7,
+            "range": "6\u20137",
+            "length": 2,
+            "mw_monoisotopic_da": 259.19,
+            "mw_average_da": 259.349,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "V",
+            "start": 8,
+            "end": 8,
+            "range": "8\u20138",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "LTTG",
+            "start": 9,
+            "end": 12,
+            "range": "9\u201312",
+            "length": 4,
+            "mw_monoisotopic_da": 390.211,
+            "mw_average_da": 390.437,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "LP",
+            "start": 13,
+            "end": 14,
+            "range": "13\u201314",
+            "length": 2,
+            "mw_monoisotopic_da": 228.147,
+            "mw_average_da": 228.291,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "A",
+            "start": 15,
+            "end": 15,
+            "range": "15\u201315",
+            "length": 1,
+            "mw_monoisotopic_da": 89.048,
+            "mw_average_da": 89.094,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "L",
+            "start": 16,
+            "end": 16,
+            "range": "16\u201316",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "ISW",
+            "start": 17,
+            "end": 19,
+            "range": "17\u201319",
+            "length": 3,
+            "mw_monoisotopic_da": 404.206,
+            "mw_average_da": 404.466,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          }
+        ]
+      },
+      {
+        "enzyme": "Neutrophil_elastase",
+        "category": "physiological",
+        "compartment": "Blood / Neutrophils & SIF",
+        "specificity": "C-terminal to A/V/I/T (not before P)",
+        "n_cleavages": 9,
+        "cleavage_positions": [
+          2,
+          4,
+          5,
+          8,
+          10,
+          11,
+          15,
+          17,
+          20
+        ],
+        "scissile_bonds": [
+          "I2 \u2702 G3",
+          "A4 \u2702 V5",
+          "V5 \u2702 L6",
+          "V8 \u2702 L9",
+          "T10 \u2702 T11",
+          "T11 \u2702 G12",
+          "A15 \u2702 L16",
+          "I17 \u2702 S18",
+          "I20 \u2702 K21"
+        ],
+        "fragments": [
+          {
+            "sequence": "GI",
+            "start": 1,
+            "end": 2,
+            "range": "1\u20132",
+            "length": 2,
+            "mw_monoisotopic_da": 188.116,
+            "mw_average_da": 188.227,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "GA",
+            "start": 3,
+            "end": 4,
+            "range": "3\u20134",
+            "length": 2,
+            "mw_monoisotopic_da": 146.069,
+            "mw_average_da": 146.146,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "V",
+            "start": 5,
+            "end": 5,
+            "range": "5\u20135",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "LKV",
+            "start": 6,
+            "end": 8,
+            "range": "6\u20138",
+            "length": 3,
+            "mw_monoisotopic_da": 358.258,
+            "mw_average_da": 358.481,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "LT",
+            "start": 9,
+            "end": 10,
+            "range": "9\u201310",
+            "length": 2,
+            "mw_monoisotopic_da": 232.142,
+            "mw_average_da": 232.28,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "T",
+            "start": 11,
+            "end": 11,
+            "range": "11\u201311",
+            "length": 1,
+            "mw_monoisotopic_da": 119.058,
+            "mw_average_da": 119.12,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "GLPA",
+            "start": 12,
+            "end": 15,
+            "range": "12\u201315",
+            "length": 4,
+            "mw_monoisotopic_da": 356.206,
+            "mw_average_da": 356.422,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "LI",
+            "start": 16,
+            "end": 17,
+            "range": "16\u201317",
+            "length": 2,
+            "mw_monoisotopic_da": 244.179,
+            "mw_average_da": 244.334,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "SWI",
+            "start": 18,
+            "end": 20,
+            "range": "18\u201320",
+            "length": 3,
+            "mw_monoisotopic_da": 404.206,
+            "mw_average_da": 404.466,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "KRKRQQ",
+            "start": 21,
+            "end": 26,
+            "range": "21\u201326",
+            "length": 6,
+            "mw_monoisotopic_da": 842.52,
+            "mw_average_da": 843.0,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          }
+        ]
+      },
+      {
+        "enzyme": "Pepsin_pH>2",
+        "category": "physiological",
+        "compartment": "Gastric Fluid (SGF, pH > 2)",
+        "specificity": "Broad hydrophobic/aromatic cleavage (F/L/W/Y/A/E/Q)",
+        "n_cleavages": 7,
+        "cleavage_positions": [
+          4,
+          5,
+          6,
+          8,
+          16,
+          18,
+          19
+        ],
+        "scissile_bonds": [
+          "A4 \u2702 V5",
+          "V5 \u2702 L6",
+          "L6 \u2702 K7",
+          "V8 \u2702 L9",
+          "L16 \u2702 I17",
+          "S18 \u2702 W19",
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGA",
+            "start": 1,
+            "end": 4,
+            "range": "1\u20134",
+            "length": 4,
+            "mw_monoisotopic_da": 316.175,
+            "mw_average_da": 316.357,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "V",
+            "start": 5,
+            "end": 5,
+            "range": "5\u20135",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "L",
+            "start": 6,
+            "end": 6,
+            "range": "6\u20136",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "KV",
+            "start": 7,
+            "end": 8,
+            "range": "7\u20138",
+            "length": 2,
+            "mw_monoisotopic_da": 245.174,
+            "mw_average_da": 245.322,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "LTTGLPAL",
+            "start": 9,
+            "end": 16,
+            "range": "9\u201316",
+            "length": 8,
+            "mw_monoisotopic_da": 784.469,
+            "mw_average_da": 784.951,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "IS",
+            "start": 17,
+            "end": 18,
+            "range": "17\u201318",
+            "length": 2,
+            "mw_monoisotopic_da": 218.127,
+            "mw_average_da": 218.253,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "W",
+            "start": 19,
+            "end": 19,
+            "range": "19\u201319",
+            "length": 1,
+            "mw_monoisotopic_da": 204.09,
+            "mw_average_da": 204.228,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          }
+        ]
+      },
+      {
+        "enzyme": "Trypsin",
+        "category": "physiological",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "specificity": "C-terminal to K/R (Keil Pro & flanking blocking rules)",
+        "n_cleavages": 5,
+        "cleavage_positions": [
+          7,
+          21,
+          22,
+          23,
+          24
+        ],
+        "scissile_bonds": [
+          "K7 \u2702 V8",
+          "K21 \u2702 R22",
+          "R22 \u2702 K23",
+          "K23 \u2702 R24",
+          "R24 \u2702 Q25"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLK",
+            "start": 1,
+            "end": 7,
+            "range": "1\u20137",
+            "length": 7,
+            "mw_monoisotopic_da": 656.422,
+            "mw_average_da": 656.823,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "VLTTGLPALISWIK",
+            "start": 8,
+            "end": 21,
+            "range": "8\u201321",
+            "length": 14,
+            "mw_monoisotopic_da": 1510.912,
+            "mw_average_da": 1511.868,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "R",
+            "start": 22,
+            "end": 22,
+            "range": "22\u201322",
+            "length": 1,
+            "mw_monoisotopic_da": 174.112,
+            "mw_average_da": 174.203,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "K",
+            "start": 23,
+            "end": 23,
+            "range": "23\u201323",
+            "length": 1,
+            "mw_monoisotopic_da": 146.106,
+            "mw_average_da": 146.189,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "R",
+            "start": 24,
+            "end": 24,
+            "range": "24\u201324",
+            "length": 1,
+            "mw_monoisotopic_da": 174.112,
+            "mw_average_da": 174.203,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "QQ",
+            "start": 25,
+            "end": 26,
+            "range": "25\u201326",
+            "length": 2,
+            "mw_monoisotopic_da": 274.128,
+            "mw_average_da": 274.277,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          }
+        ]
+      },
+      {
+        "enzyme": "Chymotrypsin_low",
+        "category": "physiological",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "specificity": "C-terminal to F/Y/W/L/M/H (with ExPASy blocking rules)",
+        "n_cleavages": 4,
+        "cleavage_positions": [
+          6,
+          9,
+          16,
+          19
+        ],
+        "scissile_bonds": [
+          "L6 \u2702 K7",
+          "L9 \u2702 T10",
+          "L16 \u2702 I17",
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVL",
+            "start": 1,
+            "end": 6,
+            "range": "1\u20136",
+            "length": 6,
+            "mw_monoisotopic_da": 528.327,
+            "mw_average_da": 528.649,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "KVL",
+            "start": 7,
+            "end": 9,
+            "range": "7\u20139",
+            "length": 3,
+            "mw_monoisotopic_da": 358.258,
+            "mw_average_da": 358.481,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "TTGLPAL",
+            "start": 10,
+            "end": 16,
+            "range": "10\u201316",
+            "length": 7,
+            "mw_monoisotopic_da": 671.385,
+            "mw_average_da": 671.792,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "ISW",
+            "start": 17,
+            "end": 19,
+            "range": "17\u201319",
+            "length": 3,
+            "mw_monoisotopic_da": 404.206,
+            "mw_average_da": 404.466,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          }
+        ]
+      },
+      {
+        "enzyme": "Pepsin_pH1.3",
+        "category": "physiological",
+        "compartment": "Gastric Fluid (SGF, pH 1.3)",
+        "specificity": "Preferentially flanks F/L (blocked by Pro or basic P3)",
+        "n_cleavages": 4,
+        "cleavage_positions": [
+          5,
+          6,
+          8,
+          16
+        ],
+        "scissile_bonds": [
+          "V5 \u2702 L6",
+          "L6 \u2702 K7",
+          "V8 \u2702 L9",
+          "L16 \u2702 I17"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAV",
+            "start": 1,
+            "end": 5,
+            "range": "1\u20135",
+            "length": 5,
+            "mw_monoisotopic_da": 415.243,
+            "mw_average_da": 415.49,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          },
+          {
+            "sequence": "L",
+            "start": 6,
+            "end": 6,
+            "range": "6\u20136",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          },
+          {
+            "sequence": "KV",
+            "start": 7,
+            "end": 8,
+            "range": "7\u20138",
+            "length": 2,
+            "mw_monoisotopic_da": 245.174,
+            "mw_average_da": 245.322,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          },
+          {
+            "sequence": "LTTGLPAL",
+            "start": 9,
+            "end": 16,
+            "range": "9\u201316",
+            "length": 8,
+            "mw_monoisotopic_da": 784.469,
+            "mw_average_da": 784.951,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          },
+          {
+            "sequence": "ISWIKRKRQQ",
+            "start": 17,
+            "end": 26,
+            "range": "17\u201326",
+            "length": 10,
+            "mw_monoisotopic_da": 1341.799,
+            "mw_average_da": 1342.61,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          }
+        ]
+      },
+      {
+        "enzyme": "LysC",
+        "category": "protease",
+        "compartment": "Analytical Protease",
+        "specificity": "C-terminal to K",
+        "n_cleavages": 3,
+        "cleavage_positions": [
+          7,
+          21,
+          23
+        ],
+        "scissile_bonds": [
+          "K7 \u2702 V8",
+          "K21 \u2702 R22",
+          "K23 \u2702 R24"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLK",
+            "start": 1,
+            "end": 7,
+            "range": "1\u20137",
+            "length": 7,
+            "mw_monoisotopic_da": 656.422,
+            "mw_average_da": 656.823,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "LysC",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "VLTTGLPALISWIK",
+            "start": 8,
+            "end": 21,
+            "range": "8\u201321",
+            "length": 14,
+            "mw_monoisotopic_da": 1510.912,
+            "mw_average_da": 1511.868,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "LysC",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "RK",
+            "start": 22,
+            "end": 23,
+            "range": "22\u201323",
+            "length": 2,
+            "mw_monoisotopic_da": 302.207,
+            "mw_average_da": 302.377,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "LysC",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "RQQ",
+            "start": 24,
+            "end": 26,
+            "range": "24\u201326",
+            "length": 3,
+            "mw_monoisotopic_da": 430.229,
+            "mw_average_da": 430.464,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "LysC",
+            "compartment": "Analytical Protease"
+          }
+        ]
+      },
+      {
+        "enzyme": "LysN",
+        "category": "protease",
+        "compartment": "Analytical Protease",
+        "specificity": "N-terminal to K",
+        "n_cleavages": 3,
+        "cleavage_positions": [
+          6,
+          20,
+          22
+        ],
+        "scissile_bonds": [
+          "L6 \u2702 K7",
+          "I20 \u2702 K21",
+          "R22 \u2702 K23"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVL",
+            "start": 1,
+            "end": 6,
+            "range": "1\u20136",
+            "length": 6,
+            "mw_monoisotopic_da": 528.327,
+            "mw_average_da": 528.649,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "LysN",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KVLTTGLPALISWI",
+            "start": 7,
+            "end": 20,
+            "range": "7\u201320",
+            "length": 14,
+            "mw_monoisotopic_da": 1510.912,
+            "mw_average_da": 1511.868,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "LysN",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KR",
+            "start": 21,
+            "end": 22,
+            "range": "21\u201322",
+            "length": 2,
+            "mw_monoisotopic_da": 302.207,
+            "mw_average_da": 302.377,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "LysN",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KRQQ",
+            "start": 23,
+            "end": 26,
+            "range": "23\u201326",
+            "length": 4,
+            "mw_monoisotopic_da": 558.324,
+            "mw_average_da": 558.638,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "LysN",
+            "compartment": "Analytical Protease"
+          }
+        ]
+      },
+      {
+        "enzyme": "Arg-C_proteinase",
+        "category": "protease",
+        "compartment": "Analytical Protease",
+        "specificity": "C-terminal to R",
+        "n_cleavages": 2,
+        "cleavage_positions": [
+          22,
+          24
+        ],
+        "scissile_bonds": [
+          "R22 \u2702 K23",
+          "R24 \u2702 Q25"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISWIKR",
+            "start": 1,
+            "end": 22,
+            "range": "1\u201322",
+            "length": 22,
+            "mw_monoisotopic_da": 2305.425,
+            "mw_average_da": 2306.864,
+            "net_charge_pH74": 2.99,
+            "generating_enzyme": "Arg-C_proteinase",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KR",
+            "start": 23,
+            "end": 24,
+            "range": "23\u201324",
+            "length": 2,
+            "mw_monoisotopic_da": 302.207,
+            "mw_average_da": 302.377,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "Arg-C_proteinase",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "QQ",
+            "start": 25,
+            "end": 26,
+            "range": "25\u201326",
+            "length": 2,
+            "mw_monoisotopic_da": 274.128,
+            "mw_average_da": 274.277,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Arg-C_proteinase",
+            "compartment": "Analytical Protease"
+          }
+        ]
+      },
+      {
+        "enzyme": "Clostripain",
+        "category": "protease",
+        "compartment": "Analytical Protease",
+        "specificity": "C-terminal to R",
+        "n_cleavages": 2,
+        "cleavage_positions": [
+          22,
+          24
+        ],
+        "scissile_bonds": [
+          "R22 \u2702 K23",
+          "R24 \u2702 Q25"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISWIKR",
+            "start": 1,
+            "end": 22,
+            "range": "1\u201322",
+            "length": 22,
+            "mw_monoisotopic_da": 2305.425,
+            "mw_average_da": 2306.864,
+            "net_charge_pH74": 2.99,
+            "generating_enzyme": "Clostripain",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KR",
+            "start": 23,
+            "end": 24,
+            "range": "23\u201324",
+            "length": 2,
+            "mw_monoisotopic_da": 302.207,
+            "mw_average_da": 302.377,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "Clostripain",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "QQ",
+            "start": 25,
+            "end": 26,
+            "range": "25\u201326",
+            "length": 2,
+            "mw_monoisotopic_da": 274.128,
+            "mw_average_da": 274.277,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Clostripain",
+            "compartment": "Analytical Protease"
+          }
+        ]
+      },
+      {
+        "enzyme": "BNPS-Skatole",
+        "category": "chemical",
+        "compartment": "Chemical Reagent",
+        "specificity": "C-terminal to W",
+        "n_cleavages": 1,
+        "cleavage_positions": [
+          19
+        ],
+        "scissile_bonds": [
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISW",
+            "start": 1,
+            "end": 19,
+            "range": "1\u201319",
+            "length": 19,
+            "mw_monoisotopic_da": 1908.145,
+            "mw_average_da": 1909.343,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "BNPS-Skatole",
+            "compartment": "Chemical Reagent"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "BNPS-Skatole",
+            "compartment": "Chemical Reagent"
+          }
+        ]
+      },
+      {
+        "enzyme": "Chymotrypsin_high",
+        "category": "physiological",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "specificity": "C-terminal to F/Y/W (not before P; W not before M)",
+        "n_cleavages": 1,
+        "cleavage_positions": [
+          19
+        ],
+        "scissile_bonds": [
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISW",
+            "start": 1,
+            "end": 19,
+            "range": "1\u201319",
+            "length": 19,
+            "mw_monoisotopic_da": 1908.145,
+            "mw_average_da": 1909.343,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Chymotrypsin_high",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Chymotrypsin_high",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          }
+        ]
+      },
+      {
+        "enzyme": "Iodosobenzoic_acid",
+        "category": "chemical",
+        "compartment": "Chemical Reagent",
+        "specificity": "C-terminal to W",
+        "n_cleavages": 1,
+        "cleavage_positions": [
+          19
+        ],
+        "scissile_bonds": [
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISW",
+            "start": 1,
+            "end": 19,
+            "range": "1\u201319",
+            "length": 19,
+            "mw_monoisotopic_da": 1908.145,
+            "mw_average_da": 1909.343,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Iodosobenzoic_acid",
+            "compartment": "Chemical Reagent"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Iodosobenzoic_acid",
+            "compartment": "Chemical Reagent"
+          }
+        ]
+      }
+    ],
+    "non_cutting_enzymes": [
+      "Asp-N_endopeptidase",
+      "Asp-N_endopeptidase_Nterm_Glu",
+      "CNBr",
+      "Caspase_1",
+      "Caspase_10",
+      "Caspase_2",
+      "Caspase_3",
+      "Caspase_4",
+      "Caspase_5",
+      "Caspase_6",
+      "Caspase_7",
+      "Caspase_8",
+      "Caspase_9",
+      "Enterokinase",
+      "Factor_Xa",
+      "Formic_acid",
+      "Glutamyl_endopeptidase",
+      "Granzyme_B",
+      "Hydroxylamine",
+      "NTCB",
+      "Proline_endopeptidase",
+      "Staphylococcal_peptidase_I",
+      "TEV_protease",
+      "Thrombin"
+    ],
+    "physiological_hotspots": [
+      {
+        "position": 5,
+        "scissile_bond": "V5 \u2702 L6",
+        "n_physiological_enzymes": 5,
+        "enzymes": [
+          "Pepsin_pH1.3",
+          "Pepsin_pH>2",
+          "Neutrophil_elastase",
+          "Proteinase_K",
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 8,
+        "scissile_bond": "V8 \u2702 L9",
+        "n_physiological_enzymes": 5,
+        "enzymes": [
+          "Pepsin_pH1.3",
+          "Pepsin_pH>2",
+          "Neutrophil_elastase",
+          "Proteinase_K",
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 16,
+        "scissile_bond": "L16 \u2702 I17",
+        "n_physiological_enzymes": 5,
+        "enzymes": [
+          "Chymotrypsin_low",
+          "Pepsin_pH1.3",
+          "Pepsin_pH>2",
+          "Proteinase_K",
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 19,
+        "scissile_bond": "W19 \u2702 I20",
+        "n_physiological_enzymes": 5,
+        "enzymes": [
+          "Chymotrypsin_high",
+          "Chymotrypsin_low",
+          "Pepsin_pH>2",
+          "Proteinase_K",
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 4,
+        "scissile_bond": "A4 \u2702 V5",
+        "n_physiological_enzymes": 4,
+        "enzymes": [
+          "Pepsin_pH>2",
+          "Neutrophil_elastase",
+          "Proteinase_K",
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 6,
+        "scissile_bond": "L6 \u2702 K7",
+        "n_physiological_enzymes": 4,
+        "enzymes": [
+          "Chymotrypsin_low",
+          "Pepsin_pH1.3",
+          "Pepsin_pH>2",
+          "Proteinase_K"
+        ]
+      },
+      {
+        "position": 15,
+        "scissile_bond": "A15 \u2702 L16",
+        "n_physiological_enzymes": 3,
+        "enzymes": [
+          "Neutrophil_elastase",
+          "Proteinase_K",
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 2,
+        "scissile_bond": "I2 \u2702 G3",
+        "n_physiological_enzymes": 2,
+        "enzymes": [
+          "Neutrophil_elastase",
+          "Proteinase_K"
+        ]
+      },
+      {
+        "position": 7,
+        "scissile_bond": "K7 \u2702 V8",
+        "n_physiological_enzymes": 2,
+        "enzymes": [
+          "Trypsin",
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 9,
+        "scissile_bond": "L9 \u2702 T10",
+        "n_physiological_enzymes": 2,
+        "enzymes": [
+          "Chymotrypsin_low",
+          "Proteinase_K"
+        ]
+      },
+      {
+        "position": 10,
+        "scissile_bond": "T10 \u2702 T11",
+        "n_physiological_enzymes": 2,
+        "enzymes": [
+          "Neutrophil_elastase",
+          "Proteinase_K"
+        ]
+      },
+      {
+        "position": 11,
+        "scissile_bond": "T11 \u2702 G12",
+        "n_physiological_enzymes": 2,
+        "enzymes": [
+          "Neutrophil_elastase",
+          "Proteinase_K"
+        ]
+      },
+      {
+        "position": 17,
+        "scissile_bond": "I17 \u2702 S18",
+        "n_physiological_enzymes": 2,
+        "enzymes": [
+          "Neutrophil_elastase",
+          "Proteinase_K"
+        ]
+      },
+      {
+        "position": 20,
+        "scissile_bond": "I20 \u2702 K21",
+        "n_physiological_enzymes": 2,
+        "enzymes": [
+          "Neutrophil_elastase",
+          "Proteinase_K"
+        ]
+      },
+      {
+        "position": 1,
+        "scissile_bond": "G1 \u2702 I2",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 3,
+        "scissile_bond": "G3 \u2702 A4",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 12,
+        "scissile_bond": "G12 \u2702 L13",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 13,
+        "scissile_bond": "L13 \u2702 P14",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Proteinase_K"
+        ]
+      },
+      {
+        "position": 14,
+        "scissile_bond": "P14 \u2702 A15",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Thermolysin"
+        ]
+      },
+      {
+        "position": 18,
+        "scissile_bond": "S18 \u2702 W19",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Pepsin_pH>2"
+        ]
+      },
+      {
+        "position": 21,
+        "scissile_bond": "K21 \u2702 R22",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Trypsin"
+        ]
+      },
+      {
+        "position": 22,
+        "scissile_bond": "R22 \u2702 K23",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Trypsin"
+        ]
+      },
+      {
+        "position": 23,
+        "scissile_bond": "K23 \u2702 R24",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Trypsin"
+        ]
+      },
+      {
+        "position": 24,
+        "scissile_bond": "R24 \u2702 Q25",
+        "n_physiological_enzymes": 1,
+        "enzymes": [
+          "Trypsin"
+        ]
+      }
+    ],
+    "by_enzyme": {
+      "Proteinase_K": {
+        "enzyme": "Proteinase_K",
+        "category": "physiological",
+        "compartment": "Broad-Spectrum Serine Protease",
+        "specificity": "C-terminal to aliphatic/aromatic A/E/F/I/L/T/V/W/Y",
+        "n_cleavages": 14,
+        "cleavage_positions": [
+          2,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15,
+          16,
+          17,
+          19,
+          20
+        ],
+        "scissile_bonds": [
+          "I2 \u2702 G3",
+          "A4 \u2702 V5",
+          "V5 \u2702 L6",
+          "L6 \u2702 K7",
+          "V8 \u2702 L9",
+          "L9 \u2702 T10",
+          "T10 \u2702 T11",
+          "T11 \u2702 G12",
+          "L13 \u2702 P14",
+          "A15 \u2702 L16",
+          "L16 \u2702 I17",
+          "I17 \u2702 S18",
+          "W19 \u2702 I20",
+          "I20 \u2702 K21"
+        ],
+        "fragments": [
+          {
+            "sequence": "GI",
+            "start": 1,
+            "end": 2,
+            "range": "1\u20132",
+            "length": 2,
+            "mw_monoisotopic_da": 188.116,
+            "mw_average_da": 188.227,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "GA",
+            "start": 3,
+            "end": 4,
+            "range": "3\u20134",
+            "length": 2,
+            "mw_monoisotopic_da": 146.069,
+            "mw_average_da": 146.146,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "V",
+            "start": 5,
+            "end": 5,
+            "range": "5\u20135",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "L",
+            "start": 6,
+            "end": 6,
+            "range": "6\u20136",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "KV",
+            "start": 7,
+            "end": 8,
+            "range": "7\u20138",
+            "length": 2,
+            "mw_monoisotopic_da": 245.174,
+            "mw_average_da": 245.322,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "L",
+            "start": 9,
+            "end": 9,
+            "range": "9\u20139",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "T",
+            "start": 10,
+            "end": 10,
+            "range": "10\u201310",
+            "length": 1,
+            "mw_monoisotopic_da": 119.058,
+            "mw_average_da": 119.12,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "T",
+            "start": 11,
+            "end": 11,
+            "range": "11\u201311",
+            "length": 1,
+            "mw_monoisotopic_da": 119.058,
+            "mw_average_da": 119.12,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "GL",
+            "start": 12,
+            "end": 13,
+            "range": "12\u201313",
+            "length": 2,
+            "mw_monoisotopic_da": 188.116,
+            "mw_average_da": 188.227,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "PA",
+            "start": 14,
+            "end": 15,
+            "range": "14\u201315",
+            "length": 2,
+            "mw_monoisotopic_da": 186.1,
+            "mw_average_da": 186.211,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "L",
+            "start": 16,
+            "end": 16,
+            "range": "16\u201316",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "I",
+            "start": 17,
+            "end": 17,
+            "range": "17\u201317",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "SW",
+            "start": 18,
+            "end": 19,
+            "range": "18\u201319",
+            "length": 2,
+            "mw_monoisotopic_da": 291.122,
+            "mw_average_da": 291.307,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "I",
+            "start": 20,
+            "end": 20,
+            "range": "20\u201320",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          },
+          {
+            "sequence": "KRKRQQ",
+            "start": 21,
+            "end": 26,
+            "range": "21\u201326",
+            "length": 6,
+            "mw_monoisotopic_da": 842.52,
+            "mw_average_da": 843.0,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Proteinase_K",
+            "compartment": "Broad-Spectrum Serine Protease"
+          }
+        ]
+      },
+      "Thermolysin": {
+        "enzyme": "Thermolysin",
+        "category": "physiological",
+        "compartment": "Broad-Spectrum Metalloprotease",
+        "specificity": "N-terminal to A/F/I/L/M/V (not after D/E)",
+        "n_cleavages": 11,
+        "cleavage_positions": [
+          1,
+          3,
+          4,
+          5,
+          7,
+          8,
+          12,
+          14,
+          15,
+          16,
+          19
+        ],
+        "scissile_bonds": [
+          "G1 \u2702 I2",
+          "G3 \u2702 A4",
+          "A4 \u2702 V5",
+          "V5 \u2702 L6",
+          "K7 \u2702 V8",
+          "V8 \u2702 L9",
+          "G12 \u2702 L13",
+          "P14 \u2702 A15",
+          "A15 \u2702 L16",
+          "L16 \u2702 I17",
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "G",
+            "start": 1,
+            "end": 1,
+            "range": "1\u20131",
+            "length": 1,
+            "mw_monoisotopic_da": 75.032,
+            "mw_average_da": 75.067,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "IG",
+            "start": 2,
+            "end": 3,
+            "range": "2\u20133",
+            "length": 2,
+            "mw_monoisotopic_da": 188.116,
+            "mw_average_da": 188.227,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "A",
+            "start": 4,
+            "end": 4,
+            "range": "4\u20134",
+            "length": 1,
+            "mw_monoisotopic_da": 89.048,
+            "mw_average_da": 89.094,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "V",
+            "start": 5,
+            "end": 5,
+            "range": "5\u20135",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "LK",
+            "start": 6,
+            "end": 7,
+            "range": "6\u20137",
+            "length": 2,
+            "mw_monoisotopic_da": 259.19,
+            "mw_average_da": 259.349,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "V",
+            "start": 8,
+            "end": 8,
+            "range": "8\u20138",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "LTTG",
+            "start": 9,
+            "end": 12,
+            "range": "9\u201312",
+            "length": 4,
+            "mw_monoisotopic_da": 390.211,
+            "mw_average_da": 390.437,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "LP",
+            "start": 13,
+            "end": 14,
+            "range": "13\u201314",
+            "length": 2,
+            "mw_monoisotopic_da": 228.147,
+            "mw_average_da": 228.291,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "A",
+            "start": 15,
+            "end": 15,
+            "range": "15\u201315",
+            "length": 1,
+            "mw_monoisotopic_da": 89.048,
+            "mw_average_da": 89.094,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "L",
+            "start": 16,
+            "end": 16,
+            "range": "16\u201316",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "ISW",
+            "start": 17,
+            "end": 19,
+            "range": "17\u201319",
+            "length": 3,
+            "mw_monoisotopic_da": 404.206,
+            "mw_average_da": 404.466,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Thermolysin",
+            "compartment": "Broad-Spectrum Metalloprotease"
+          }
+        ]
+      },
+      "Neutrophil_elastase": {
+        "enzyme": "Neutrophil_elastase",
+        "category": "physiological",
+        "compartment": "Blood / Neutrophils & SIF",
+        "specificity": "C-terminal to A/V/I/T (not before P)",
+        "n_cleavages": 9,
+        "cleavage_positions": [
+          2,
+          4,
+          5,
+          8,
+          10,
+          11,
+          15,
+          17,
+          20
+        ],
+        "scissile_bonds": [
+          "I2 \u2702 G3",
+          "A4 \u2702 V5",
+          "V5 \u2702 L6",
+          "V8 \u2702 L9",
+          "T10 \u2702 T11",
+          "T11 \u2702 G12",
+          "A15 \u2702 L16",
+          "I17 \u2702 S18",
+          "I20 \u2702 K21"
+        ],
+        "fragments": [
+          {
+            "sequence": "GI",
+            "start": 1,
+            "end": 2,
+            "range": "1\u20132",
+            "length": 2,
+            "mw_monoisotopic_da": 188.116,
+            "mw_average_da": 188.227,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "GA",
+            "start": 3,
+            "end": 4,
+            "range": "3\u20134",
+            "length": 2,
+            "mw_monoisotopic_da": 146.069,
+            "mw_average_da": 146.146,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "V",
+            "start": 5,
+            "end": 5,
+            "range": "5\u20135",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "LKV",
+            "start": 6,
+            "end": 8,
+            "range": "6\u20138",
+            "length": 3,
+            "mw_monoisotopic_da": 358.258,
+            "mw_average_da": 358.481,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "LT",
+            "start": 9,
+            "end": 10,
+            "range": "9\u201310",
+            "length": 2,
+            "mw_monoisotopic_da": 232.142,
+            "mw_average_da": 232.28,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "T",
+            "start": 11,
+            "end": 11,
+            "range": "11\u201311",
+            "length": 1,
+            "mw_monoisotopic_da": 119.058,
+            "mw_average_da": 119.12,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "GLPA",
+            "start": 12,
+            "end": 15,
+            "range": "12\u201315",
+            "length": 4,
+            "mw_monoisotopic_da": 356.206,
+            "mw_average_da": 356.422,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "LI",
+            "start": 16,
+            "end": 17,
+            "range": "16\u201317",
+            "length": 2,
+            "mw_monoisotopic_da": 244.179,
+            "mw_average_da": 244.334,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "SWI",
+            "start": 18,
+            "end": 20,
+            "range": "18\u201320",
+            "length": 3,
+            "mw_monoisotopic_da": 404.206,
+            "mw_average_da": 404.466,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          },
+          {
+            "sequence": "KRKRQQ",
+            "start": 21,
+            "end": 26,
+            "range": "21\u201326",
+            "length": 6,
+            "mw_monoisotopic_da": 842.52,
+            "mw_average_da": 843.0,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Neutrophil_elastase",
+            "compartment": "Blood / Neutrophils & SIF"
+          }
+        ]
+      },
+      "Pepsin_pH>2": {
+        "enzyme": "Pepsin_pH>2",
+        "category": "physiological",
+        "compartment": "Gastric Fluid (SGF, pH > 2)",
+        "specificity": "Broad hydrophobic/aromatic cleavage (F/L/W/Y/A/E/Q)",
+        "n_cleavages": 7,
+        "cleavage_positions": [
+          4,
+          5,
+          6,
+          8,
+          16,
+          18,
+          19
+        ],
+        "scissile_bonds": [
+          "A4 \u2702 V5",
+          "V5 \u2702 L6",
+          "L6 \u2702 K7",
+          "V8 \u2702 L9",
+          "L16 \u2702 I17",
+          "S18 \u2702 W19",
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGA",
+            "start": 1,
+            "end": 4,
+            "range": "1\u20134",
+            "length": 4,
+            "mw_monoisotopic_da": 316.175,
+            "mw_average_da": 316.357,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "V",
+            "start": 5,
+            "end": 5,
+            "range": "5\u20135",
+            "length": 1,
+            "mw_monoisotopic_da": 117.079,
+            "mw_average_da": 117.148,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "L",
+            "start": 6,
+            "end": 6,
+            "range": "6\u20136",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "KV",
+            "start": 7,
+            "end": 8,
+            "range": "7\u20138",
+            "length": 2,
+            "mw_monoisotopic_da": 245.174,
+            "mw_average_da": 245.322,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "LTTGLPAL",
+            "start": 9,
+            "end": 16,
+            "range": "9\u201316",
+            "length": 8,
+            "mw_monoisotopic_da": 784.469,
+            "mw_average_da": 784.951,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "IS",
+            "start": 17,
+            "end": 18,
+            "range": "17\u201318",
+            "length": 2,
+            "mw_monoisotopic_da": 218.127,
+            "mw_average_da": 218.253,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "W",
+            "start": 19,
+            "end": 19,
+            "range": "19\u201319",
+            "length": 1,
+            "mw_monoisotopic_da": 204.09,
+            "mw_average_da": 204.228,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Pepsin_pH>2",
+            "compartment": "Gastric Fluid (SGF, pH > 2)"
+          }
+        ]
+      },
+      "Trypsin": {
+        "enzyme": "Trypsin",
+        "category": "physiological",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "specificity": "C-terminal to K/R (Keil Pro & flanking blocking rules)",
+        "n_cleavages": 5,
+        "cleavage_positions": [
+          7,
+          21,
+          22,
+          23,
+          24
+        ],
+        "scissile_bonds": [
+          "K7 \u2702 V8",
+          "K21 \u2702 R22",
+          "R22 \u2702 K23",
+          "K23 \u2702 R24",
+          "R24 \u2702 Q25"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLK",
+            "start": 1,
+            "end": 7,
+            "range": "1\u20137",
+            "length": 7,
+            "mw_monoisotopic_da": 656.422,
+            "mw_average_da": 656.823,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "VLTTGLPALISWIK",
+            "start": 8,
+            "end": 21,
+            "range": "8\u201321",
+            "length": 14,
+            "mw_monoisotopic_da": 1510.912,
+            "mw_average_da": 1511.868,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "R",
+            "start": 22,
+            "end": 22,
+            "range": "22\u201322",
+            "length": 1,
+            "mw_monoisotopic_da": 174.112,
+            "mw_average_da": 174.203,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "K",
+            "start": 23,
+            "end": 23,
+            "range": "23\u201323",
+            "length": 1,
+            "mw_monoisotopic_da": 146.106,
+            "mw_average_da": 146.189,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "R",
+            "start": 24,
+            "end": 24,
+            "range": "24\u201324",
+            "length": 1,
+            "mw_monoisotopic_da": 174.112,
+            "mw_average_da": 174.203,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "QQ",
+            "start": 25,
+            "end": 26,
+            "range": "25\u201326",
+            "length": 2,
+            "mw_monoisotopic_da": 274.128,
+            "mw_average_da": 274.277,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Trypsin",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          }
+        ]
+      },
+      "Chymotrypsin_low": {
+        "enzyme": "Chymotrypsin_low",
+        "category": "physiological",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "specificity": "C-terminal to F/Y/W/L/M/H (with ExPASy blocking rules)",
+        "n_cleavages": 4,
+        "cleavage_positions": [
+          6,
+          9,
+          16,
+          19
+        ],
+        "scissile_bonds": [
+          "L6 \u2702 K7",
+          "L9 \u2702 T10",
+          "L16 \u2702 I17",
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVL",
+            "start": 1,
+            "end": 6,
+            "range": "1\u20136",
+            "length": 6,
+            "mw_monoisotopic_da": 528.327,
+            "mw_average_da": 528.649,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "KVL",
+            "start": 7,
+            "end": 9,
+            "range": "7\u20139",
+            "length": 3,
+            "mw_monoisotopic_da": 358.258,
+            "mw_average_da": 358.481,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "TTGLPAL",
+            "start": 10,
+            "end": 16,
+            "range": "10\u201316",
+            "length": 7,
+            "mw_monoisotopic_da": 671.385,
+            "mw_average_da": 671.792,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "ISW",
+            "start": 17,
+            "end": 19,
+            "range": "17\u201319",
+            "length": 3,
+            "mw_monoisotopic_da": 404.206,
+            "mw_average_da": 404.466,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Chymotrypsin_low",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          }
+        ]
+      },
+      "Pepsin_pH1.3": {
+        "enzyme": "Pepsin_pH1.3",
+        "category": "physiological",
+        "compartment": "Gastric Fluid (SGF, pH 1.3)",
+        "specificity": "Preferentially flanks F/L (blocked by Pro or basic P3)",
+        "n_cleavages": 4,
+        "cleavage_positions": [
+          5,
+          6,
+          8,
+          16
+        ],
+        "scissile_bonds": [
+          "V5 \u2702 L6",
+          "L6 \u2702 K7",
+          "V8 \u2702 L9",
+          "L16 \u2702 I17"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAV",
+            "start": 1,
+            "end": 5,
+            "range": "1\u20135",
+            "length": 5,
+            "mw_monoisotopic_da": 415.243,
+            "mw_average_da": 415.49,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          },
+          {
+            "sequence": "L",
+            "start": 6,
+            "end": 6,
+            "range": "6\u20136",
+            "length": 1,
+            "mw_monoisotopic_da": 131.095,
+            "mw_average_da": 131.175,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          },
+          {
+            "sequence": "KV",
+            "start": 7,
+            "end": 8,
+            "range": "7\u20138",
+            "length": 2,
+            "mw_monoisotopic_da": 245.174,
+            "mw_average_da": 245.322,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          },
+          {
+            "sequence": "LTTGLPAL",
+            "start": 9,
+            "end": 16,
+            "range": "9\u201316",
+            "length": 8,
+            "mw_monoisotopic_da": 784.469,
+            "mw_average_da": 784.951,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          },
+          {
+            "sequence": "ISWIKRKRQQ",
+            "start": 17,
+            "end": 26,
+            "range": "17\u201326",
+            "length": 10,
+            "mw_monoisotopic_da": 1341.799,
+            "mw_average_da": 1342.61,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Pepsin_pH1.3",
+            "compartment": "Gastric Fluid (SGF, pH 1.3)"
+          }
+        ]
+      },
+      "LysC": {
+        "enzyme": "LysC",
+        "category": "protease",
+        "compartment": "Analytical Protease",
+        "specificity": "C-terminal to K",
+        "n_cleavages": 3,
+        "cleavage_positions": [
+          7,
+          21,
+          23
+        ],
+        "scissile_bonds": [
+          "K7 \u2702 V8",
+          "K21 \u2702 R22",
+          "K23 \u2702 R24"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLK",
+            "start": 1,
+            "end": 7,
+            "range": "1\u20137",
+            "length": 7,
+            "mw_monoisotopic_da": 656.422,
+            "mw_average_da": 656.823,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "LysC",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "VLTTGLPALISWIK",
+            "start": 8,
+            "end": 21,
+            "range": "8\u201321",
+            "length": 14,
+            "mw_monoisotopic_da": 1510.912,
+            "mw_average_da": 1511.868,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "LysC",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "RK",
+            "start": 22,
+            "end": 23,
+            "range": "22\u201323",
+            "length": 2,
+            "mw_monoisotopic_da": 302.207,
+            "mw_average_da": 302.377,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "LysC",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "RQQ",
+            "start": 24,
+            "end": 26,
+            "range": "24\u201326",
+            "length": 3,
+            "mw_monoisotopic_da": 430.229,
+            "mw_average_da": 430.464,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "LysC",
+            "compartment": "Analytical Protease"
+          }
+        ]
+      },
+      "LysN": {
+        "enzyme": "LysN",
+        "category": "protease",
+        "compartment": "Analytical Protease",
+        "specificity": "N-terminal to K",
+        "n_cleavages": 3,
+        "cleavage_positions": [
+          6,
+          20,
+          22
+        ],
+        "scissile_bonds": [
+          "L6 \u2702 K7",
+          "I20 \u2702 K21",
+          "R22 \u2702 K23"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVL",
+            "start": 1,
+            "end": 6,
+            "range": "1\u20136",
+            "length": 6,
+            "mw_monoisotopic_da": 528.327,
+            "mw_average_da": 528.649,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "LysN",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KVLTTGLPALISWI",
+            "start": 7,
+            "end": 20,
+            "range": "7\u201320",
+            "length": 14,
+            "mw_monoisotopic_da": 1510.912,
+            "mw_average_da": 1511.868,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "LysN",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KR",
+            "start": 21,
+            "end": 22,
+            "range": "21\u201322",
+            "length": 2,
+            "mw_monoisotopic_da": 302.207,
+            "mw_average_da": 302.377,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "LysN",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KRQQ",
+            "start": 23,
+            "end": 26,
+            "range": "23\u201326",
+            "length": 4,
+            "mw_monoisotopic_da": 558.324,
+            "mw_average_da": 558.638,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "LysN",
+            "compartment": "Analytical Protease"
+          }
+        ]
+      },
+      "Arg-C_proteinase": {
+        "enzyme": "Arg-C_proteinase",
+        "category": "protease",
+        "compartment": "Analytical Protease",
+        "specificity": "C-terminal to R",
+        "n_cleavages": 2,
+        "cleavage_positions": [
+          22,
+          24
+        ],
+        "scissile_bonds": [
+          "R22 \u2702 K23",
+          "R24 \u2702 Q25"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISWIKR",
+            "start": 1,
+            "end": 22,
+            "range": "1\u201322",
+            "length": 22,
+            "mw_monoisotopic_da": 2305.425,
+            "mw_average_da": 2306.864,
+            "net_charge_pH74": 2.99,
+            "generating_enzyme": "Arg-C_proteinase",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KR",
+            "start": 23,
+            "end": 24,
+            "range": "23\u201324",
+            "length": 2,
+            "mw_monoisotopic_da": 302.207,
+            "mw_average_da": 302.377,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "Arg-C_proteinase",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "QQ",
+            "start": 25,
+            "end": 26,
+            "range": "25\u201326",
+            "length": 2,
+            "mw_monoisotopic_da": 274.128,
+            "mw_average_da": 274.277,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Arg-C_proteinase",
+            "compartment": "Analytical Protease"
+          }
+        ]
+      },
+      "Clostripain": {
+        "enzyme": "Clostripain",
+        "category": "protease",
+        "compartment": "Analytical Protease",
+        "specificity": "C-terminal to R",
+        "n_cleavages": 2,
+        "cleavage_positions": [
+          22,
+          24
+        ],
+        "scissile_bonds": [
+          "R22 \u2702 K23",
+          "R24 \u2702 Q25"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISWIKR",
+            "start": 1,
+            "end": 22,
+            "range": "1\u201322",
+            "length": 22,
+            "mw_monoisotopic_da": 2305.425,
+            "mw_average_da": 2306.864,
+            "net_charge_pH74": 2.99,
+            "generating_enzyme": "Clostripain",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "KR",
+            "start": 23,
+            "end": 24,
+            "range": "23\u201324",
+            "length": 2,
+            "mw_monoisotopic_da": 302.207,
+            "mw_average_da": 302.377,
+            "net_charge_pH74": 1.99,
+            "generating_enzyme": "Clostripain",
+            "compartment": "Analytical Protease"
+          },
+          {
+            "sequence": "QQ",
+            "start": 25,
+            "end": 26,
+            "range": "25\u201326",
+            "length": 2,
+            "mw_monoisotopic_da": 274.128,
+            "mw_average_da": 274.277,
+            "net_charge_pH74": -0.01,
+            "generating_enzyme": "Clostripain",
+            "compartment": "Analytical Protease"
+          }
+        ]
+      },
+      "BNPS-Skatole": {
+        "enzyme": "BNPS-Skatole",
+        "category": "chemical",
+        "compartment": "Chemical Reagent",
+        "specificity": "C-terminal to W",
+        "n_cleavages": 1,
+        "cleavage_positions": [
+          19
+        ],
+        "scissile_bonds": [
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISW",
+            "start": 1,
+            "end": 19,
+            "range": "1\u201319",
+            "length": 19,
+            "mw_monoisotopic_da": 1908.145,
+            "mw_average_da": 1909.343,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "BNPS-Skatole",
+            "compartment": "Chemical Reagent"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "BNPS-Skatole",
+            "compartment": "Chemical Reagent"
+          }
+        ]
+      },
+      "Chymotrypsin_high": {
+        "enzyme": "Chymotrypsin_high",
+        "category": "physiological",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "specificity": "C-terminal to F/Y/W (not before P; W not before M)",
+        "n_cleavages": 1,
+        "cleavage_positions": [
+          19
+        ],
+        "scissile_bonds": [
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISW",
+            "start": 1,
+            "end": 19,
+            "range": "1\u201319",
+            "length": 19,
+            "mw_monoisotopic_da": 1908.145,
+            "mw_average_da": 1909.343,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Chymotrypsin_high",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Chymotrypsin_high",
+            "compartment": "Intestinal Fluid (SIF) & Circulation"
+          }
+        ]
+      },
+      "Iodosobenzoic_acid": {
+        "enzyme": "Iodosobenzoic_acid",
+        "category": "chemical",
+        "compartment": "Chemical Reagent",
+        "specificity": "C-terminal to W",
+        "n_cleavages": 1,
+        "cleavage_positions": [
+          19
+        ],
+        "scissile_bonds": [
+          "W19 \u2702 I20"
+        ],
+        "fragments": [
+          {
+            "sequence": "GIGAVLKVLTTGLPALISW",
+            "start": 1,
+            "end": 19,
+            "range": "1\u201319",
+            "length": 19,
+            "mw_monoisotopic_da": 1908.145,
+            "mw_average_da": 1909.343,
+            "net_charge_pH74": 0.99,
+            "generating_enzyme": "Iodosobenzoic_acid",
+            "compartment": "Chemical Reagent"
+          },
+          {
+            "sequence": "IKRKRQQ",
+            "start": 20,
+            "end": 26,
+            "range": "20\u201326",
+            "length": 7,
+            "mw_monoisotopic_da": 955.604,
+            "mw_average_da": 956.159,
+            "net_charge_pH74": 3.99,
+            "generating_enzyme": "Iodosobenzoic_acid",
+            "compartment": "Chemical Reagent"
+          }
+        ]
+      }
+    }
+  },
+  "applicability_domain": {
+    "peptide_sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+    "is_inside_domain": true,
+    "decision": "INSIDE_DOMAIN_HIGH_CONFIDENCE",
+    "confidence_level": "High (Core Training Domain)",
+    "leverage": {
+      "h_query": 0.0087,
+      "h_critical_warning": 0.0458,
+      "leverage_ratio": 0.19,
+      "is_inside": true,
+      "criterion": "h <= h* = 3*(p+1)/N"
+    },
+    "mahalanobis": {
+      "distance": 2.51,
+      "threshold_95pct": 5.15,
+      "threshold_99pct": 6.46,
+      "is_inside_95": true,
+      "is_inside_99": true,
+      "distance_ratio_to_95": 0.49
+    },
+    "latent_space": {
+      "n_components": 10,
+      "explained_variance_ratio": 0.7209,
+      "explained_variance_percentage": "72.1%"
+    },
+    "bounding_box": {
+      "n_properties_checked": 10,
+      "n_violations": 0,
+      "violations": [],
+      "is_inside": true,
+      "property_details": {
+        "length": {
+          "query_value": 26.0,
+          "training_min": 3.0,
+          "training_max": 59.0,
+          "training_p01": 4.0,
+          "training_p99": 46.8,
+          "within_full_range": true,
+          "within_core_percentile": true
+        },
+        "molecular_weight": {
+          "query_value": 2845.74,
+          "training_min": 307.09,
+          "training_max": 6830.51,
+          "training_p01": 540.35,
+          "training_p99": 5114.18,
+          "within_full_range": true,
+          "within_core_percentile": true
+        },
+        "net_charge_pH74": {
+          "query_value": 4.99,
+          "training_min": -7.96,
+          "training_max": 10.86,
+          "training_p01": -4.99,
+          "training_p99": 9.02,
+          "within_full_range": true,
+          "within_core_percentile": true
+        },
+        "isoelectric_point": {
+          "query_value": 12.51,
+          "training_min": 2.84,
+          "training_max": 13.18,
+          "training_p01": 2.89,
+          "training_p99": 12.78,
+          "within_full_range": true,
+          "within_core_percentile": true
+        },
+        "gravy": {
+          "query_value": 0.27,
+          "training_min": -3.64,
+          "training_max": 2.57,
+          "training_p01": -2.18,
+          "training_p99": 1.99,
+          "within_full_range": true,
+          "within_core_percentile": true
+        },
+        "aromaticity": {
+          "query_value": 0.04,
+          "training_min": 0.0,
+          "training_max": 0.67,
+          "training_p01": 0.0,
+          "training_p99": 0.4,
+          "within_full_range": true,
+          "within_core_percentile": true
+        },
+        "hydrophobic_moment": {
+          "query_value": 0.35,
+          "training_min": 0.0,
+          "training_max": 1.36,
+          "training_p01": 0.02,
+          "training_p99": 1.1,
+          "within_full_range": true,
+          "within_core_percentile": true
+        },
+        "instability_index": {
+          "query_value": 60.0,
+          "training_min": 33.33,
+          "training_max": 85.0,
+          "training_p01": 42.0,
+          "training_p99": 76.92,
+          "within_full_range": true,
+          "within_core_percentile": true
+        },
+        "aliphatic_index": {
+          "query_value": 135.0,
+          "training_min": 0.0,
+          "training_max": 205.0,
+          "training_p01": 0.0,
+          "training_p99": 195.0,
+          "within_full_range": true,
+          "within_core_percentile": true
+        },
+        "boman_index": {
+          "query_value": -0.13,
+          "training_min": -0.58,
+          "training_max": 0.73,
+          "training_p01": -0.49,
+          "training_p99": 0.56,
+          "within_full_range": true,
+          "within_core_percentile": true
+        }
+      }
+    },
+    "knn_neighborhood": {
+      "mean_distance_k5": 5.75,
+      "training_95pct": 6.99,
+      "training_99pct": 10.15,
+      "percentile_in_training": 90.7,
+      "nearest_peptides": [
+        {
+          "sequence": "FVPIFTYGELQRVQQRKESKKMITIR",
+          "length": 26,
+          "environment": "Mammalian Plasma",
+          "half_life_seconds": 263.4
+        },
+        {
+          "sequence": "FVPIFTYGELQRVQQRKESKKPPMITIR",
+          "length": 28,
+          "environment": "Mammalian Plasma",
+          "half_life_seconds": 315.0
+        },
+        {
+          "sequence": "QIGLFRVASMASEKMK",
+          "length": 16,
+          "environment": "Simulated Intestinal Fluid (SIF)",
+          "half_life_seconds": 0.0021
+        },
+        {
+          "sequence": "MAPRGFSCLLLLTGEIDLPVKRRA",
+          "length": 24,
+          "environment": "Mammalian Plasma",
+          "half_life_seconds": 1800.0
+        },
+        {
+          "sequence": "FVPIFTYGELQRVQQRKESKKPPAKLAALKA",
+          "length": 31,
+          "environment": "Mammalian Plasma",
+          "half_life_seconds": 596.4
+        }
+      ]
+    },
+    "oecd_compliance": {
+      "principle_1_defined_endpoint": "Yes (log10 metabolic half-life in seconds across defined physiological media)",
+      "principle_2_unambiguous_algorithm": "Yes (Leak-free Sklearn Pipeline Ensemble + MEROPS PWMs + ExPASy PeptideCutter + Analytical/3D SASA)",
+      "principle_3_defined_domain_of_applicability": "Yes (Williams Leverage, Mahalanobis PCA, Physicochemical Box, k-NN)",
+      "principle_4_appropriate_goodness_of_fit_and_robustness": "Yes (Homology-Grouped 5x5 Nested CV, Locked External Hold-Out, Y-Randomization, Out-of-Sample Conformal CI)",
+      "principle_5_mechanistic_interpretation": "Yes (ExPASy PeptideCutter + MEROPS scissile bonds, steric accessibility, terminal capping)"
+    },
+    "explicit_user_message": "INSIDE applicability domain (INSIDE_DOMAIN_HIGH_CONFIDENCE): Williams leverage h/h* = 0.19 (<=1.0), Mahalanobis D/D95 = 0.49, 0 physicochemical range violations."
+  },
+  "shap_explainability": {
+    "base_value_log10_s": 1.7115,
+    "predicted_log10_s": 2.3327,
+    "top_contributions": [
+      {
+        "feature": "env_human_plasma",
+        "label": "Environment: Human Plasma",
+        "feature_value": 1.0,
+        "shap_log10_s": 0.5998,
+        "direction": "Stabilizing (+t\u00bd)"
+      },
+      {
+        "feature": "mod_pegylated",
+        "label": "Mod Pegylated",
+        "feature_value": 0.0,
+        "shap_log10_s": 0.3001,
+        "direction": "Stabilizing (+t\u00bd)"
+      },
+      {
+        "feature": "env_simulated_intestinal_fluid_sif",
+        "label": "Environment: Intestinal Fluid (SIF)",
+        "feature_value": 0.0,
+        "shap_log10_s": 0.2405,
+        "direction": "Stabilizing (+t\u00bd)"
+      },
+      {
+        "feature": "env_mammalian_plasma",
+        "label": "Env Mammalian Plasma",
+        "feature_value": 0.0,
+        "shap_log10_s": -0.1415,
+        "direction": "Destabilizing (\u2212t\u00bd)"
+      },
+      {
+        "feature": "comp_A",
+        "label": "Comp A",
+        "feature_value": 0.0769,
+        "shap_log10_s": -0.1292,
+        "direction": "Destabilizing (\u2212t\u00bd)"
+      },
+      {
+        "feature": "pc_proline_endo_sites",
+        "label": "Pc Proline Endo Sites",
+        "feature_value": 0.0,
+        "shap_log10_s": -0.1209,
+        "direction": "Destabilizing (\u2212t\u00bd)"
+      },
+      {
+        "feature": "c_term_aromatic_flag",
+        "label": "C Term Aromatic Flag",
+        "feature_value": 0.0,
+        "shap_log10_s": -0.1179,
+        "direction": "Destabilizing (\u2212t\u00bd)"
+      },
+      {
+        "feature": "struct_has_experimental_structure",
+        "label": "Struct Has Experimental Structure",
+        "feature_value": 1.0,
+        "shap_log10_s": 0.0799,
+        "direction": "Stabilizing (+t\u00bd)"
+      },
+      {
+        "feature": "net_charge_pH20",
+        "label": "Net Charge Ph20",
+        "feature_value": 5.6863,
+        "shap_log10_s": -0.0729,
+        "direction": "Destabilizing (\u2212t\u00bd)"
+      },
+      {
+        "feature": "elastase_terminal_prob",
+        "label": "Elastase Terminal Prob",
+        "feature_value": 0.5787,
+        "shap_log10_s": -0.0167,
+        "direction": "Destabilizing (\u2212t\u00bd)"
+      },
+      {
+        "feature": "aromaticity",
+        "label": "Aromaticity",
+        "feature_value": 0.0385,
+        "shap_log10_s": 0.0,
+        "direction": "Stabilizing (+t\u00bd)"
+      },
+      {
+        "feature": "instability_index",
+        "label": "Instability Index",
+        "feature_value": 60.0,
+        "shap_log10_s": 0.0,
+        "direction": "Stabilizing (+t\u00bd)"
+      }
+    ]
+  },
+  "probability_matrix": {
+    "Pepsin": [
+      0.3926,
+      0.1679,
+      0.3394,
+      0.4869,
+      0.3946,
+      0.2259,
+      0.323,
+      0.2483,
+      0.5624,
+      0.229,
+      0.2066,
+      0.1375,
+      0.0839,
+      0.0741,
+      0.0959,
+      0.8366,
+      0.2305,
+      0.196,
+      0.6792,
+      0.0264,
+      0.0052,
+      0.0019,
+      0.0016,
+      0.0105,
+      0.0462
+    ],
+    "Trypsin": [
+      0.0416,
+      0.1599,
+      0.0758,
+      0.0014,
+      0.0742,
+      0.001,
+      0.626,
+      0.0593,
+      0.0009,
+      0.0325,
+      0.0679,
+      0.0096,
+      0.0,
+      0.0769,
+      0.003,
+      0.0012,
+      0.091,
+      0.0351,
+      0.0521,
+      0.0357,
+      0.6491,
+      0.7917,
+      0.6745,
+      0.8342,
+      0.0555
+    ],
+    "Chymotrypsin": [
+      0.0841,
+      0.1965,
+      0.1552,
+      0.1137,
+      0.179,
+      0.2173,
+      0.0205,
+      0.1008,
+      0.2974,
+      0.1075,
+      0.1818,
+      0.036,
+      0.0149,
+      0.0117,
+      0.2529,
+      0.366,
+      0.2063,
+      0.0739,
+      0.6777,
+      0.0479,
+      0.0079,
+      0.0034,
+      0.0086,
+      0.0068,
+      0.1045
+    ],
+    "Elastase": [
+      0.4223,
+      0.5787,
+      0.5539,
+      0.8232,
+      0.8017,
+      0.1246,
+      0.0069,
+      0.7103,
+      0.1187,
+      0.0888,
+      0.1703,
+      0.2387,
+      0.0066,
+      0.0084,
+      0.8765,
+      0.1445,
+      0.3732,
+      0.4599,
+      0.0982,
+      0.26,
+      0.0056,
+      0.0056,
+      0.0061,
+      0.007,
+      0.1346
+    ],
+    "DPP-IV": [
+      0.001,
+      0.0381,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001
+    ],
+    "Neprilysin": [
+      0.6078,
+      0.1803,
+      0.1229,
+      0.6802,
+      0.6311,
+      0.0468,
+      0.7163,
+      0.6915,
+      0.1526,
+      0.0932,
+      0.1437,
+      0.3766,
+      0.0221,
+      0.0113,
+      0.6646,
+      0.6769,
+      0.0939,
+      0.0984,
+      0.4961,
+      0.0279,
+      0.1933,
+      0.0493,
+      0.2904,
+      0.1981,
+      0.197
+    ],
+    "Carboxypeptidase_A": [
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.0354
+    ],
+    "Kallikrein": [
+      0.0657,
+      0.1492,
+      0.1118,
+      0.0508,
+      0.1463,
+      0.0571,
+      0.7354,
+      0.0994,
+      0.0539,
+      0.097,
+      0.083,
+      0.094,
+      0.0019,
+      0.009,
+      0.1863,
+      0.0835,
+      0.2262,
+      0.0564,
+      0.059,
+      0.0573,
+      0.6115,
+      0.7727,
+      0.636,
+      0.8148,
+      0.0849
+    ]
+  },
+  "cleavage_sites": [
+    {
+      "enzyme": "Elastase",
+      "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+      "position": 15,
+      "p1": "A15",
+      "p1_prime": "L16",
+      "scissile_bond": "A15 \u2702 L16",
+      "probability": 0.8765,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Pepsin",
+      "compartment": "Gastric Fluid (SGF) / Stomach",
+      "position": 16,
+      "p1": "L16",
+      "p1_prime": "I17",
+      "scissile_bond": "L16 \u2702 I17",
+      "probability": 0.8366,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Trypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "position": 24,
+      "p1": "R24",
+      "p1_prime": "Q25",
+      "scissile_bond": "R24 \u2702 Q25",
+      "probability": 0.8342,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Elastase",
+      "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+      "position": 4,
+      "p1": "A4",
+      "p1_prime": "V5",
+      "scissile_bond": "A4 \u2702 V5",
+      "probability": 0.8232,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Kallikrein",
+      "compartment": "Blood Plasma & Tissue Fluid",
+      "position": 24,
+      "p1": "R24",
+      "p1_prime": "Q25",
+      "scissile_bond": "R24 \u2702 Q25",
+      "probability": 0.8148,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Elastase",
+      "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+      "position": 5,
+      "p1": "V5",
+      "p1_prime": "L6",
+      "scissile_bond": "V5 \u2702 L6",
+      "probability": 0.8017,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Trypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "position": 22,
+      "p1": "R22",
+      "p1_prime": "K23",
+      "scissile_bond": "R22 \u2702 K23",
+      "probability": 0.7917,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Kallikrein",
+      "compartment": "Blood Plasma & Tissue Fluid",
+      "position": 22,
+      "p1": "R22",
+      "p1_prime": "K23",
+      "scissile_bond": "R22 \u2702 K23",
+      "probability": 0.7727,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Kallikrein",
+      "compartment": "Blood Plasma & Tissue Fluid",
+      "position": 7,
+      "p1": "K7",
+      "p1_prime": "V8",
+      "scissile_bond": "K7 \u2702 V8",
+      "probability": 0.7354,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "position": 7,
+      "p1": "K7",
+      "p1_prime": "V8",
+      "scissile_bond": "K7 \u2702 V8",
+      "probability": 0.7163,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Elastase",
+      "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+      "position": 8,
+      "p1": "V8",
+      "p1_prime": "L9",
+      "scissile_bond": "V8 \u2702 L9",
+      "probability": 0.7103,
+      "confidence": "High"
+    },
+    {
+      "enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "position": 8,
+      "p1": "V8",
+      "p1_prime": "L9",
+      "scissile_bond": "V8 \u2702 L9",
+      "probability": 0.6915,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "position": 4,
+      "p1": "A4",
+      "p1_prime": "V5",
+      "scissile_bond": "A4 \u2702 V5",
+      "probability": 0.6802,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Pepsin",
+      "compartment": "Gastric Fluid (SGF) / Stomach",
+      "position": 19,
+      "p1": "W19",
+      "p1_prime": "I20",
+      "scissile_bond": "W19 \u2702 I20",
+      "probability": 0.6792,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Chymotrypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "position": 19,
+      "p1": "W19",
+      "p1_prime": "I20",
+      "scissile_bond": "W19 \u2702 I20",
+      "probability": 0.6777,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "position": 16,
+      "p1": "L16",
+      "p1_prime": "I17",
+      "scissile_bond": "L16 \u2702 I17",
+      "probability": 0.6769,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Trypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "position": 23,
+      "p1": "K23",
+      "p1_prime": "R24",
+      "scissile_bond": "K23 \u2702 R24",
+      "probability": 0.6745,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "position": 15,
+      "p1": "A15",
+      "p1_prime": "L16",
+      "scissile_bond": "A15 \u2702 L16",
+      "probability": 0.6646,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Trypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "position": 21,
+      "p1": "K21",
+      "p1_prime": "R22",
+      "scissile_bond": "K21 \u2702 R22",
+      "probability": 0.6491,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Kallikrein",
+      "compartment": "Blood Plasma & Tissue Fluid",
+      "position": 23,
+      "p1": "K23",
+      "p1_prime": "R24",
+      "scissile_bond": "K23 \u2702 R24",
+      "probability": 0.636,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "position": 5,
+      "p1": "V5",
+      "p1_prime": "L6",
+      "scissile_bond": "V5 \u2702 L6",
+      "probability": 0.6311,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Trypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "position": 7,
+      "p1": "K7",
+      "p1_prime": "V8",
+      "scissile_bond": "K7 \u2702 V8",
+      "probability": 0.626,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Kallikrein",
+      "compartment": "Blood Plasma & Tissue Fluid",
+      "position": 21,
+      "p1": "K21",
+      "p1_prime": "R22",
+      "scissile_bond": "K21 \u2702 R22",
+      "probability": 0.6115,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "position": 1,
+      "p1": "G1",
+      "p1_prime": "I2",
+      "scissile_bond": "G1 \u2702 I2",
+      "probability": 0.6078,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Elastase",
+      "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+      "position": 2,
+      "p1": "I2",
+      "p1_prime": "G3",
+      "scissile_bond": "I2 \u2702 G3",
+      "probability": 0.5787,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Pepsin",
+      "compartment": "Gastric Fluid (SGF) / Stomach",
+      "position": 9,
+      "p1": "L9",
+      "p1_prime": "T10",
+      "scissile_bond": "L9 \u2702 T10",
+      "probability": 0.5624,
+      "confidence": "Moderate"
+    },
+    {
+      "enzyme": "Elastase",
+      "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+      "position": 3,
+      "p1": "G3",
+      "p1_prime": "A4",
+      "scissile_bond": "G3 \u2702 A4",
+      "probability": 0.5539,
+      "confidence": "Moderate"
+    }
+  ],
+  "derived_peptides": [
+    {
+      "fragment_sequence": "GIGAVLKVL",
+      "length": 9,
+      "start_pos": 1,
+      "end_pos": 9,
+      "range": "1\u20139",
+      "generating_enzyme": "Pepsin",
+      "compartment": "Gastric Fluid (SGF) / Stomach",
+      "n_terminal_bond": "Peptide N-terminus",
+      "c_terminal_bond": "L9 \u2702 T10",
+      "predicted_half_life": "72.5 s",
+      "predicted_95_ci": "1.6 \u2013 3223.6 s",
+      "t_half_minutes": 1.21,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "TTGLPAL",
+      "length": 7,
+      "start_pos": 10,
+      "end_pos": 16,
+      "range": "10\u201316",
+      "generating_enzyme": "Pepsin",
+      "compartment": "Gastric Fluid (SGF) / Stomach",
+      "n_terminal_bond": "L9 \u2702 T10",
+      "c_terminal_bond": "L16 \u2702 I17",
+      "predicted_half_life": "20.1 min",
+      "predicted_95_ci": "0.5 \u2013 891.6 min",
+      "t_half_minutes": 20.06,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "ISW",
+      "length": 3,
+      "start_pos": 17,
+      "end_pos": 19,
+      "range": "17\u201319",
+      "generating_enzyme": "Pepsin",
+      "compartment": "Gastric Fluid (SGF) / Stomach",
+      "n_terminal_bond": "L16 \u2702 I17",
+      "c_terminal_bond": "W19 \u2702 I20",
+      "predicted_half_life": "10.5 min",
+      "predicted_95_ci": "0.2 \u2013 466.1 min",
+      "t_half_minutes": 10.49,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "IKRKRQQ",
+      "length": 7,
+      "start_pos": 20,
+      "end_pos": 26,
+      "range": "20\u201326",
+      "generating_enzyme": "Pepsin",
+      "compartment": "Gastric Fluid (SGF) / Stomach",
+      "n_terminal_bond": "W19 \u2702 I20",
+      "c_terminal_bond": "Peptide C-terminus",
+      "predicted_half_life": "6.1 min",
+      "predicted_95_ci": "0.1 \u2013 270.1 min",
+      "t_half_minutes": 6.08,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "GIGAVLK",
+      "length": 7,
+      "start_pos": 1,
+      "end_pos": 7,
+      "range": "1\u20137",
+      "generating_enzyme": "Trypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "n_terminal_bond": "Peptide N-terminus",
+      "c_terminal_bond": "K7 \u2702 V8",
+      "predicted_half_life": "118.8 s",
+      "predicted_95_ci": "2.7 \u2013 5279.5 s",
+      "t_half_minutes": 1.98,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "VLTTGLPALISWIK",
+      "length": 14,
+      "start_pos": 8,
+      "end_pos": 21,
+      "range": "8\u201321",
+      "generating_enzyme": "Trypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "n_terminal_bond": "K7 \u2702 V8",
+      "c_terminal_bond": "K21 \u2702 R22",
+      "predicted_half_life": "3.7 min",
+      "predicted_95_ci": "0.1 \u2013 163.4 min",
+      "t_half_minutes": 3.68,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "GIGAVLKVLTTGLPALISW",
+      "length": 19,
+      "start_pos": 1,
+      "end_pos": 19,
+      "range": "1\u201319",
+      "generating_enzyme": "Chymotrypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "n_terminal_bond": "Peptide N-terminus",
+      "c_terminal_bond": "W19 \u2702 I20",
+      "predicted_half_life": "3.9 min",
+      "predicted_95_ci": "0.1 \u2013 175.1 min",
+      "t_half_minutes": 3.94,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "IKRKRQQ",
+      "length": 7,
+      "start_pos": 20,
+      "end_pos": 26,
+      "range": "20\u201326",
+      "generating_enzyme": "Chymotrypsin",
+      "compartment": "Intestinal Fluid (SIF) & Circulation",
+      "n_terminal_bond": "W19 \u2702 I20",
+      "c_terminal_bond": "Peptide C-terminus",
+      "predicted_half_life": "6.1 min",
+      "predicted_95_ci": "0.1 \u2013 270.1 min",
+      "t_half_minutes": 6.08,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "LKV",
+      "length": 3,
+      "start_pos": 6,
+      "end_pos": 8,
+      "range": "6\u20138",
+      "generating_enzyme": "Elastase",
+      "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+      "n_terminal_bond": "V5 \u2702 L6",
+      "c_terminal_bond": "V8 \u2702 L9",
+      "predicted_half_life": "8.4 min",
+      "predicted_95_ci": "0.2 \u2013 374.1 min",
+      "t_half_minutes": 8.42,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "LTTGLPA",
+      "length": 7,
+      "start_pos": 9,
+      "end_pos": 15,
+      "range": "9\u201315",
+      "generating_enzyme": "Elastase",
+      "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+      "n_terminal_bond": "V8 \u2702 L9",
+      "c_terminal_bond": "A15 \u2702 L16",
+      "predicted_half_life": "13.1 min",
+      "predicted_95_ci": "0.3 \u2013 582.7 min",
+      "t_half_minutes": 13.11,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "LISWIKRKRQQ",
+      "length": 11,
+      "start_pos": 16,
+      "end_pos": 26,
+      "range": "16\u201326",
+      "generating_enzyme": "Elastase",
+      "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+      "n_terminal_bond": "A15 \u2702 L16",
+      "c_terminal_bond": "Peptide C-terminus",
+      "predicted_half_life": "4.4 min",
+      "predicted_95_ci": "0.1 \u2013 196.8 min",
+      "t_half_minutes": 4.43,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+      "length": 26,
+      "start_pos": 1,
+      "end_pos": 26,
+      "range": "1\u201326",
+      "generating_enzyme": "DPP-IV",
+      "compartment": "Blood Plasma & Endothelial Cell Surface",
+      "n_terminal_bond": "Peptide N-terminus",
+      "c_terminal_bond": "Peptide C-terminus",
+      "predicted_half_life": "6.0 min",
+      "predicted_95_ci": "0.1 \u2013 267.6 min",
+      "t_half_minutes": 6.02,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "IGA",
+      "length": 3,
+      "start_pos": 2,
+      "end_pos": 4,
+      "range": "2\u20134",
+      "generating_enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "n_terminal_bond": "G1 \u2702 I2",
+      "c_terminal_bond": "A4 \u2702 V5",
+      "predicted_half_life": "10.4 min",
+      "predicted_95_ci": "0.2 \u2013 461.8 min",
+      "t_half_minutes": 10.39,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "LTTGLPA",
+      "length": 7,
+      "start_pos": 9,
+      "end_pos": 15,
+      "range": "9\u201315",
+      "generating_enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "n_terminal_bond": "V8 \u2702 L9",
+      "c_terminal_bond": "A15 \u2702 L16",
+      "predicted_half_life": "13.1 min",
+      "predicted_95_ci": "0.3 \u2013 582.7 min",
+      "t_half_minutes": 13.11,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "ISWIKRKRQQ",
+      "length": 10,
+      "start_pos": 17,
+      "end_pos": 26,
+      "range": "17\u201326",
+      "generating_enzyme": "Neprilysin",
+      "compartment": "Kidney, Blood Vessel Walls & Circulation",
+      "n_terminal_bond": "L16 \u2702 I17",
+      "c_terminal_bond": "Peptide C-terminus",
+      "predicted_half_life": "6.3 min",
+      "predicted_95_ci": "0.1 \u2013 281.4 min",
+      "t_half_minutes": 6.33,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+      "length": 26,
+      "start_pos": 1,
+      "end_pos": 26,
+      "range": "1\u201326",
+      "generating_enzyme": "Carboxypeptidase_A",
+      "compartment": "Intestinal Fluid (SIF) Pancreatic Exopeptidase",
+      "n_terminal_bond": "Peptide N-terminus",
+      "c_terminal_bond": "Peptide C-terminus",
+      "predicted_half_life": "6.0 min",
+      "predicted_95_ci": "0.1 \u2013 267.6 min",
+      "t_half_minutes": 6.02,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "GIGAVLK",
+      "length": 7,
+      "start_pos": 1,
+      "end_pos": 7,
+      "range": "1\u20137",
+      "generating_enzyme": "Kallikrein",
+      "compartment": "Blood Plasma & Tissue Fluid",
+      "n_terminal_bond": "Peptide N-terminus",
+      "c_terminal_bond": "K7 \u2702 V8",
+      "predicted_half_life": "118.8 s",
+      "predicted_95_ci": "2.7 \u2013 5279.5 s",
+      "t_half_minutes": 1.98,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    },
+    {
+      "fragment_sequence": "VLTTGLPALISWIK",
+      "length": 14,
+      "start_pos": 8,
+      "end_pos": 21,
+      "range": "8\u201321",
+      "generating_enzyme": "Kallikrein",
+      "compartment": "Blood Plasma & Tissue Fluid",
+      "n_terminal_bond": "K7 \u2702 V8",
+      "c_terminal_bond": "K21 \u2702 R22",
+      "predicted_half_life": "3.7 min",
+      "predicted_95_ci": "0.1 \u2013 163.4 min",
+      "t_half_minutes": 3.68,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+    }
+  ],
+  "derived_peptides_by_enzyme": {
+    "Pepsin": [
+      {
+        "fragment_sequence": "GIGAVLKVL",
+        "length": 9,
+        "start_pos": 1,
+        "end_pos": 9,
+        "range": "1\u20139",
+        "generating_enzyme": "Pepsin",
+        "compartment": "Gastric Fluid (SGF) / Stomach",
+        "n_terminal_bond": "Peptide N-terminus",
+        "c_terminal_bond": "L9 \u2702 T10",
+        "predicted_half_life": "72.5 s",
+        "predicted_95_ci": "1.6 \u2013 3223.6 s",
+        "t_half_minutes": 1.21,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "TTGLPAL",
+        "length": 7,
+        "start_pos": 10,
+        "end_pos": 16,
+        "range": "10\u201316",
+        "generating_enzyme": "Pepsin",
+        "compartment": "Gastric Fluid (SGF) / Stomach",
+        "n_terminal_bond": "L9 \u2702 T10",
+        "c_terminal_bond": "L16 \u2702 I17",
+        "predicted_half_life": "20.1 min",
+        "predicted_95_ci": "0.5 \u2013 891.6 min",
+        "t_half_minutes": 20.06,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "ISW",
+        "length": 3,
+        "start_pos": 17,
+        "end_pos": 19,
+        "range": "17\u201319",
+        "generating_enzyme": "Pepsin",
+        "compartment": "Gastric Fluid (SGF) / Stomach",
+        "n_terminal_bond": "L16 \u2702 I17",
+        "c_terminal_bond": "W19 \u2702 I20",
+        "predicted_half_life": "10.5 min",
+        "predicted_95_ci": "0.2 \u2013 466.1 min",
+        "t_half_minutes": 10.49,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "IKRKRQQ",
+        "length": 7,
+        "start_pos": 20,
+        "end_pos": 26,
+        "range": "20\u201326",
+        "generating_enzyme": "Pepsin",
+        "compartment": "Gastric Fluid (SGF) / Stomach",
+        "n_terminal_bond": "W19 \u2702 I20",
+        "c_terminal_bond": "Peptide C-terminus",
+        "predicted_half_life": "6.1 min",
+        "predicted_95_ci": "0.1 \u2013 270.1 min",
+        "t_half_minutes": 6.08,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      }
+    ],
+    "Trypsin": [
+      {
+        "fragment_sequence": "GIGAVLK",
+        "length": 7,
+        "start_pos": 1,
+        "end_pos": 7,
+        "range": "1\u20137",
+        "generating_enzyme": "Trypsin",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "n_terminal_bond": "Peptide N-terminus",
+        "c_terminal_bond": "K7 \u2702 V8",
+        "predicted_half_life": "118.8 s",
+        "predicted_95_ci": "2.7 \u2013 5279.5 s",
+        "t_half_minutes": 1.98,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "VLTTGLPALISWIK",
+        "length": 14,
+        "start_pos": 8,
+        "end_pos": 21,
+        "range": "8\u201321",
+        "generating_enzyme": "Trypsin",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "n_terminal_bond": "K7 \u2702 V8",
+        "c_terminal_bond": "K21 \u2702 R22",
+        "predicted_half_life": "3.7 min",
+        "predicted_95_ci": "0.1 \u2013 163.4 min",
+        "t_half_minutes": 3.68,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "R",
+        "length": 1,
+        "start_pos": 22,
+        "end_pos": 22,
+        "range": "22\u201322",
+        "generating_enzyme": "Trypsin",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "n_terminal_bond": "K21 \u2702 R22",
+        "c_terminal_bond": "R22 \u2702 K23"
+      },
+      {
+        "fragment_sequence": "K",
+        "length": 1,
+        "start_pos": 23,
+        "end_pos": 23,
+        "range": "23\u201323",
+        "generating_enzyme": "Trypsin",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "n_terminal_bond": "R22 \u2702 K23",
+        "c_terminal_bond": "K23 \u2702 R24"
+      },
+      {
+        "fragment_sequence": "R",
+        "length": 1,
+        "start_pos": 24,
+        "end_pos": 24,
+        "range": "24\u201324",
+        "generating_enzyme": "Trypsin",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "n_terminal_bond": "K23 \u2702 R24",
+        "c_terminal_bond": "R24 \u2702 Q25"
+      },
+      {
+        "fragment_sequence": "QQ",
+        "length": 2,
+        "start_pos": 25,
+        "end_pos": 26,
+        "range": "25\u201326",
+        "generating_enzyme": "Trypsin",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "n_terminal_bond": "R24 \u2702 Q25",
+        "c_terminal_bond": "Peptide C-terminus"
+      }
+    ],
+    "Chymotrypsin": [
+      {
+        "fragment_sequence": "GIGAVLKVLTTGLPALISW",
+        "length": 19,
+        "start_pos": 1,
+        "end_pos": 19,
+        "range": "1\u201319",
+        "generating_enzyme": "Chymotrypsin",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "n_terminal_bond": "Peptide N-terminus",
+        "c_terminal_bond": "W19 \u2702 I20",
+        "predicted_half_life": "3.9 min",
+        "predicted_95_ci": "0.1 \u2013 175.1 min",
+        "t_half_minutes": 3.94,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "IKRKRQQ",
+        "length": 7,
+        "start_pos": 20,
+        "end_pos": 26,
+        "range": "20\u201326",
+        "generating_enzyme": "Chymotrypsin",
+        "compartment": "Intestinal Fluid (SIF) & Circulation",
+        "n_terminal_bond": "W19 \u2702 I20",
+        "c_terminal_bond": "Peptide C-terminus",
+        "predicted_half_life": "6.1 min",
+        "predicted_95_ci": "0.1 \u2013 270.1 min",
+        "t_half_minutes": 6.08,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      }
+    ],
+    "Elastase": [
+      {
+        "fragment_sequence": "GI",
+        "length": 2,
+        "start_pos": 1,
+        "end_pos": 2,
+        "range": "1\u20132",
+        "generating_enzyme": "Elastase",
+        "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+        "n_terminal_bond": "Peptide N-terminus",
+        "c_terminal_bond": "I2 \u2702 G3"
+      },
+      {
+        "fragment_sequence": "G",
+        "length": 1,
+        "start_pos": 3,
+        "end_pos": 3,
+        "range": "3\u20133",
+        "generating_enzyme": "Elastase",
+        "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+        "n_terminal_bond": "I2 \u2702 G3",
+        "c_terminal_bond": "G3 \u2702 A4"
+      },
+      {
+        "fragment_sequence": "A",
+        "length": 1,
+        "start_pos": 4,
+        "end_pos": 4,
+        "range": "4\u20134",
+        "generating_enzyme": "Elastase",
+        "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+        "n_terminal_bond": "G3 \u2702 A4",
+        "c_terminal_bond": "A4 \u2702 V5"
+      },
+      {
+        "fragment_sequence": "V",
+        "length": 1,
+        "start_pos": 5,
+        "end_pos": 5,
+        "range": "5\u20135",
+        "generating_enzyme": "Elastase",
+        "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+        "n_terminal_bond": "A4 \u2702 V5",
+        "c_terminal_bond": "V5 \u2702 L6"
+      },
+      {
+        "fragment_sequence": "LKV",
+        "length": 3,
+        "start_pos": 6,
+        "end_pos": 8,
+        "range": "6\u20138",
+        "generating_enzyme": "Elastase",
+        "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+        "n_terminal_bond": "V5 \u2702 L6",
+        "c_terminal_bond": "V8 \u2702 L9",
+        "predicted_half_life": "8.4 min",
+        "predicted_95_ci": "0.2 \u2013 374.1 min",
+        "t_half_minutes": 8.42,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "LTTGLPA",
+        "length": 7,
+        "start_pos": 9,
+        "end_pos": 15,
+        "range": "9\u201315",
+        "generating_enzyme": "Elastase",
+        "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+        "n_terminal_bond": "V8 \u2702 L9",
+        "c_terminal_bond": "A15 \u2702 L16",
+        "predicted_half_life": "13.1 min",
+        "predicted_95_ci": "0.3 \u2013 582.7 min",
+        "t_half_minutes": 13.11,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "LISWIKRKRQQ",
+        "length": 11,
+        "start_pos": 16,
+        "end_pos": 26,
+        "range": "16\u201326",
+        "generating_enzyme": "Elastase",
+        "compartment": "Intestinal Fluid (SIF) & Neutrophils",
+        "n_terminal_bond": "A15 \u2702 L16",
+        "c_terminal_bond": "Peptide C-terminus",
+        "predicted_half_life": "4.4 min",
+        "predicted_95_ci": "0.1 \u2013 196.8 min",
+        "t_half_minutes": 4.43,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      }
+    ],
+    "DPP-IV": [
+      {
+        "fragment_sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+        "length": 26,
+        "start_pos": 1,
+        "end_pos": 26,
+        "range": "1\u201326",
+        "generating_enzyme": "DPP-IV",
+        "compartment": "Blood Plasma & Endothelial Cell Surface",
+        "n_terminal_bond": "Peptide N-terminus",
+        "c_terminal_bond": "Peptide C-terminus",
+        "predicted_half_life": "6.0 min",
+        "predicted_95_ci": "0.1 \u2013 267.6 min",
+        "t_half_minutes": 6.02,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      }
+    ],
+    "Neprilysin": [
+      {
+        "fragment_sequence": "G",
+        "length": 1,
+        "start_pos": 1,
+        "end_pos": 1,
+        "range": "1\u20131",
+        "generating_enzyme": "Neprilysin",
+        "compartment": "Kidney, Blood Vessel Walls & Circulation",
+        "n_terminal_bond": "Peptide N-terminus",
+        "c_terminal_bond": "G1 \u2702 I2"
+      },
+      {
+        "fragment_sequence": "IGA",
+        "length": 3,
+        "start_pos": 2,
+        "end_pos": 4,
+        "range": "2\u20134",
+        "generating_enzyme": "Neprilysin",
+        "compartment": "Kidney, Blood Vessel Walls & Circulation",
+        "n_terminal_bond": "G1 \u2702 I2",
+        "c_terminal_bond": "A4 \u2702 V5",
+        "predicted_half_life": "10.4 min",
+        "predicted_95_ci": "0.2 \u2013 461.8 min",
+        "t_half_minutes": 10.39,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "V",
+        "length": 1,
+        "start_pos": 5,
+        "end_pos": 5,
+        "range": "5\u20135",
+        "generating_enzyme": "Neprilysin",
+        "compartment": "Kidney, Blood Vessel Walls & Circulation",
+        "n_terminal_bond": "A4 \u2702 V5",
+        "c_terminal_bond": "V5 \u2702 L6"
+      },
+      {
+        "fragment_sequence": "LK",
+        "length": 2,
+        "start_pos": 6,
+        "end_pos": 7,
+        "range": "6\u20137",
+        "generating_enzyme": "Neprilysin",
+        "compartment": "Kidney, Blood Vessel Walls & Circulation",
+        "n_terminal_bond": "V5 \u2702 L6",
+        "c_terminal_bond": "K7 \u2702 V8"
+      },
+      {
+        "fragment_sequence": "V",
+        "length": 1,
+        "start_pos": 8,
+        "end_pos": 8,
+        "range": "8\u20138",
+        "generating_enzyme": "Neprilysin",
+        "compartment": "Kidney, Blood Vessel Walls & Circulation",
+        "n_terminal_bond": "K7 \u2702 V8",
+        "c_terminal_bond": "V8 \u2702 L9"
+      },
+      {
+        "fragment_sequence": "LTTGLPA",
+        "length": 7,
+        "start_pos": 9,
+        "end_pos": 15,
+        "range": "9\u201315",
+        "generating_enzyme": "Neprilysin",
+        "compartment": "Kidney, Blood Vessel Walls & Circulation",
+        "n_terminal_bond": "V8 \u2702 L9",
+        "c_terminal_bond": "A15 \u2702 L16",
+        "predicted_half_life": "13.1 min",
+        "predicted_95_ci": "0.3 \u2013 582.7 min",
+        "t_half_minutes": 13.11,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "L",
+        "length": 1,
+        "start_pos": 16,
+        "end_pos": 16,
+        "range": "16\u201316",
+        "generating_enzyme": "Neprilysin",
+        "compartment": "Kidney, Blood Vessel Walls & Circulation",
+        "n_terminal_bond": "A15 \u2702 L16",
+        "c_terminal_bond": "L16 \u2702 I17"
+      },
+      {
+        "fragment_sequence": "ISWIKRKRQQ",
+        "length": 10,
+        "start_pos": 17,
+        "end_pos": 26,
+        "range": "17\u201326",
+        "generating_enzyme": "Neprilysin",
+        "compartment": "Kidney, Blood Vessel Walls & Circulation",
+        "n_terminal_bond": "L16 \u2702 I17",
+        "c_terminal_bond": "Peptide C-terminus",
+        "predicted_half_life": "6.3 min",
+        "predicted_95_ci": "0.1 \u2013 281.4 min",
+        "t_half_minutes": 6.33,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      }
+    ],
+    "Carboxypeptidase_A": [
+      {
+        "fragment_sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ",
+        "length": 26,
+        "start_pos": 1,
+        "end_pos": 26,
+        "range": "1\u201326",
+        "generating_enzyme": "Carboxypeptidase_A",
+        "compartment": "Intestinal Fluid (SIF) Pancreatic Exopeptidase",
+        "n_terminal_bond": "Peptide N-terminus",
+        "c_terminal_bond": "Peptide C-terminus",
+        "predicted_half_life": "6.0 min",
+        "predicted_95_ci": "0.1 \u2013 267.6 min",
+        "t_half_minutes": 6.02,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      }
+    ],
+    "Kallikrein": [
+      {
+        "fragment_sequence": "GIGAVLK",
+        "length": 7,
+        "start_pos": 1,
+        "end_pos": 7,
+        "range": "1\u20137",
+        "generating_enzyme": "Kallikrein",
+        "compartment": "Blood Plasma & Tissue Fluid",
+        "n_terminal_bond": "Peptide N-terminus",
+        "c_terminal_bond": "K7 \u2702 V8",
+        "predicted_half_life": "118.8 s",
+        "predicted_95_ci": "2.7 \u2013 5279.5 s",
+        "t_half_minutes": 1.98,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "VLTTGLPALISWIK",
+        "length": 14,
+        "start_pos": 8,
+        "end_pos": 21,
+        "range": "8\u201321",
+        "generating_enzyme": "Kallikrein",
+        "compartment": "Blood Plasma & Tissue Fluid",
+        "n_terminal_bond": "K7 \u2702 V8",
+        "c_terminal_bond": "K21 \u2702 R22",
+        "predicted_half_life": "3.7 min",
+        "predicted_95_ci": "0.1 \u2013 163.4 min",
+        "t_half_minutes": 3.68,
+        "stability_class": "Rapid Cleavage (1 \u2013 30 min)"
+      },
+      {
+        "fragment_sequence": "R",
+        "length": 1,
+        "start_pos": 22,
+        "end_pos": 22,
+        "range": "22\u201322",
+        "generating_enzyme": "Kallikrein",
+        "compartment": "Blood Plasma & Tissue Fluid",
+        "n_terminal_bond": "K21 \u2702 R22",
+        "c_terminal_bond": "R22 \u2702 K23"
+      },
+      {
+        "fragment_sequence": "K",
+        "length": 1,
+        "start_pos": 23,
+        "end_pos": 23,
+        "range": "23\u201323",
+        "generating_enzyme": "Kallikrein",
+        "compartment": "Blood Plasma & Tissue Fluid",
+        "n_terminal_bond": "R22 \u2702 K23",
+        "c_terminal_bond": "K23 \u2702 R24"
+      },
+      {
+        "fragment_sequence": "R",
+        "length": 1,
+        "start_pos": 24,
+        "end_pos": 24,
+        "range": "24\u201324",
+        "generating_enzyme": "Kallikrein",
+        "compartment": "Blood Plasma & Tissue Fluid",
+        "n_terminal_bond": "K23 \u2702 R24",
+        "c_terminal_bond": "R24 \u2702 Q25"
+      },
+      {
+        "fragment_sequence": "QQ",
+        "length": 2,
+        "start_pos": 25,
+        "end_pos": 26,
+        "range": "25\u201326",
+        "generating_enzyme": "Kallikrein",
+        "compartment": "Blood Plasma & Tissue Fluid",
+        "n_terminal_bond": "R24 \u2702 Q25",
+        "c_terminal_bond": "Peptide C-terminus"
+      }
+    ]
+  },
+  "degradation_drivers": [
+    {
+      "factor": "Multi-Site Trypsin / Serine Protease Cleavage (PeptideCutter + MEROPS)",
+      "impact": "Critical",
+      "compartments": "Small Intestine (SIF) & Circulation",
+      "detail": "5 canonical ExPASy Trypsin scissile bonds (Lys/Arg not blocked by Pro)."
+    },
+    {
+      "factor": "Hydrophobic Core Cleavage (Pepsin / Gastric Proteolysis)",
+      "impact": "Critical",
+      "compartments": "Stomach (Gastric Fluid)",
+      "detail": "4 ExPASy Pepsin (pH 1.3) cleavage junctions flanking Phe/Leu motifs."
+    },
+    {
+      "factor": "High Multi-Protease Cleavage Density",
+      "impact": "High",
+      "compartments": "Systemic & Gastrointestinal",
+      "detail": "55 total physiological PeptideCutter sites across 14 cutting agents."
+    },
+    {
+      "factor": "High Solvent Accessible Surface Area (SASA)",
+      "impact": "Moderate",
+      "compartments": "All Compartments",
+      "detail": "Solvent-exposed backbone permits unrestricted protease active-site cleft access."
+    }
+  ],
+  "rational_modifications": [
+    {
+      "modification": "N-Terminal Acetylation (Ac-Nterm)",
+      "modified_sequence": "Ac-GIGAVLKVLTTGLPALISWIKRKRQQ",
+      "environment": "Human Plasma",
+      "predicted_half_life": "65.7 s",
+      "predicted_95_ci": "1.5 \u2013 2920.7 s",
+      "t_half_minutes": 1.1,
+      "fold_increase": "0.31\u00d7",
+      "fold_increase_numeric": 0.31,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)",
+      "mechanism": "Blocks aminopeptidases and DPP-IV N-terminal dipeptide cleavage"
+    },
+    {
+      "modification": "C-Terminal Amidation (Cterm-NH2)",
+      "modified_sequence": "GIGAVLKVLTTGLPALISWIKRKRQQ-NH2",
+      "environment": "Human Plasma",
+      "predicted_half_life": "7.3 min",
+      "predicted_95_ci": "0.2 \u2013 325.7 min",
+      "t_half_minutes": 7.33,
+      "fold_increase": "2.04\u00d7",
+      "fold_increase_numeric": 2.04,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)",
+      "mechanism": "Protects against carboxypeptidase A/B C-terminal trimming"
+    },
+    {
+      "modification": "Dual Terminal Capping (Ac- ... -NH2)",
+      "modified_sequence": "Ac-GIGAVLKVLTTGLPALISWIKRKRQQ-NH2",
+      "environment": "Human Plasma",
+      "predicted_half_life": "151.7 s",
+      "predicted_95_ci": "3.4 \u2013 6742.8 s",
+      "t_half_minutes": 2.53,
+      "fold_increase": "0.71\u00d7",
+      "fold_increase_numeric": 0.71,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)",
+      "mechanism": "Eliminates free terminal charges and dual exopeptidase recognition"
+    },
+    {
+      "modification": "Head-to-Tail Backbone Cyclization",
+      "modified_sequence": "cyclo-GIGAVLKVLTTGLPALISWIKRKRQQ",
+      "environment": "Human Plasma",
+      "predicted_half_life": "5.8 min",
+      "predicted_95_ci": "0.1 \u2013 259.5 min",
+      "t_half_minutes": 5.84,
+      "fold_increase": "1.63\u00d7",
+      "fold_increase_numeric": 1.63,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)",
+      "mechanism": "Eliminates termini and constrains conformational access to endopeptidases"
+    },
+    {
+      "modification": "D-Amino Acid / Stereochemical Inversion",
+      "modified_sequence": "gigavlkvlttglpaliswikrkrqq",
+      "environment": "Human Plasma",
+      "predicted_half_life": "7.1 min",
+      "predicted_95_ci": "0.2 \u2013 316.2 min",
+      "t_half_minutes": 7.11,
+      "fold_increase": "1.98\u00d7",
+      "fold_increase_numeric": 1.98,
+      "stability_class": "Rapid Cleavage (1 \u2013 30 min)",
+      "mechanism": "Inverts L-chiral backbone stereocenters to resist L-specific proteases"
+    }
+  ],
+  "validation_summary": {
+    "N_samples": 147,
+    "R2": 0.9307,
+    "CCC": 0.9616,
+    "RMSE": 0.7699,
+    "MAE": 0.6113,
+    "Median_AE": 0.5224,
+    "Pearson_r": 0.9682,
+    "Pearson_pval": 3.9205110512619436e-89,
+    "Spearman_rho": 0.9142,
+    "Spearman_pval": 9.70523354552058e-59,
+    "Fold_Error": 4.09,
+    "Q2_F1": 0.9315,
+    "Q2_F2": 0.9307,
+    "PICP_95": 99.32,
+    "MPIW_95": 4.377
+  },
+  "explanation_diagram_path": "/tmp/cleaver_melittin_demo/Query_1_cleaver_diagram.png",
+  "id": "Query_1"
+}
